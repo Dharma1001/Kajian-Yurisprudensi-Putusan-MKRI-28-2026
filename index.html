@@ -1,0 +1,1594 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Putusan MK No. 28/PUU-XXIV/2026 | Pembelajaran Hukum Konstitusi</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display / Lora for Legal Authority & Inter for Clean Readability -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            950: '#071122',
+                            900: '#0B192C',
+                            800: '#132743',
+                            700: '#1E3A5F',
+                            600: '#2B4C7E',
+                        },
+                        gold: {
+                            50: '#FBF8F1',
+                            100: '#F5EEDB',
+                            200: '#EAD8B1',
+                            400: '#D4AF37',
+                            500: '#C59B27',
+                            600: '#A67C1E',
+                            700: '#856014',
+                        },
+                        cream: {
+                            50: '#FDFBF7',
+                            100: '#F8F5EE',
+                            200: '#EFE9DC',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Lora', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for 3D Flip Cards & Smooth UI */
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        .transform-style-3d {
+            transform-style: preserve-3d;
+        }
+        .backface-hidden {
+            backface-visibility: hidden;
+        }
+        .rotate-y-180 {
+            transform: rotateY(180deg);
+        }
+        .flip-card-inner {
+            transition: transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1);
+        }
+        .flipped .flip-card-inner {
+            transform: rotateY(180deg);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F8F5EE;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1E3A5F;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #0B192C;
+        }
+
+        /* Subtle legal seal pattern */
+        .legal-pattern {
+            background-color: #0B192C;
+            background-image: radial-gradient(#D4AF37 0.75px, transparent 0.75px), radial-gradient(#D4AF37 0.75px, #0B192C 0.75px);
+            background-size: 30px 30px;
+            background-position: 0 0, 15px 15px;
+            background-blend-mode: soft-light;
+        }
+
+        .fade-in {
+            animation: fadeIn 0.35s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-cream-100 text-slate-800 font-sans antialiased selection:bg-gold-200 selection:text-navy-900">
+
+    <!-- Mobile Header -->
+    <header class="lg:hidden sticky top-0 z-40 bg-navy-900 text-white border-b border-gold-500/30 px-4 py-3 flex items-center justify-between shadow-md">
+        <div class="flex items-center space-x-3">
+            <div class="w-9 h-9 rounded-lg bg-gold-500/20 border border-gold-400 flex items-center justify-center text-gold-400">
+                <i class="fa-solid fa-scale-balanced text-lg"></i>
+            </div>
+            <div>
+                <span class="text-xs uppercase tracking-wider text-gold-400 font-semibold block">E-Learning Konstitusi</span>
+                <h1 class="font-serif font-bold text-sm leading-tight">Putusan MK 28/PUU-XXIV/2026</h1>
+            </div>
+        </div>
+        <button id="mobile-menu-btn" aria-label="Buka Menu" class="p-2 rounded-lg bg-navy-800 text-gold-400 hover:bg-navy-700 focus:outline-none">
+            <i class="fa-solid fa-bars text-xl"></i>
+        </button>
+    </header>
+
+    <!-- Mobile Navigation Drawer Overlay -->
+    <div id="mobile-drawer" class="fixed inset-0 z-50 hidden lg:hidden">
+        <div id="mobile-backdrop" class="fixed inset-0 bg-navy-950/70 backdrop-blur-sm"></div>
+        <aside class="relative w-72 max-w-[85vw] h-full bg-navy-900 text-white flex flex-col justify-between shadow-2xl border-r border-gold-500/30 overflow-y-auto">
+            <div>
+                <div class="p-5 border-b border-navy-700 flex items-center justify-between">
+                    <div class="flex items-center space-x-2.5">
+                        <i class="fa-solid fa-landmark text-gold-400 text-xl"></i>
+                        <span class="font-serif font-bold text-base text-gold-100">Navigasi Materi</span>
+                    </div>
+                    <button id="close-mobile-menu" class="p-2 text-slate-300 hover:text-white">
+                        <i class="fa-solid fa-xmark text-lg"></i>
+                    </button>
+                </div>
+                <nav class="p-4 space-y-1.5" id="mobile-nav-links"></nav>
+            </div>
+            <div class="p-4 border-t border-navy-800 text-xs text-slate-400">
+                <p>Sumber: Salinan Resmi Putusan MK RI No. 28/PUU-XXIV/2026 (2 Maret 2026).</p>
+            </div>
+        </aside>
+    </div>
+
+    <div class="flex min-h-screen">
+        <!-- Desktop Sidebar -->
+        <aside class="hidden lg:flex lg:w-72 lg:flex-col lg:fixed lg:inset-y-0 bg-navy-900 text-white border-r border-gold-500/30 shadow-xl z-30">
+            <!-- Brand Header -->
+            <div class="p-6 border-b border-navy-700/80 legal-pattern">
+                <div class="flex items-center space-x-3 mb-3">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center text-navy-950 shadow-lg">
+                        <i class="fa-solid fa-scale-balanced text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="text-[11px] uppercase tracking-widest text-gold-400 font-semibold block">Kajian Yurisprudensi</span>
+                        <span class="font-serif font-bold text-lg text-white tracking-tight">MKRI • PUU</span>
+                    </div>
+                </div>
+                <div class="bg-navy-950/60 border border-gold-500/30 rounded-lg p-2.5">
+                    <p class="text-xs text-gold-200 font-medium">Nomor 28/PUU-XXIV/2026</p>
+                    <p class="text-[11px] text-slate-300 mt-0.5">Uji Materiil Pasal 603 & 604 KUHP Baru</p>
+                </div>
+            </div>
+
+            <!-- Global Quick Search in Sidebar -->
+            <div class="px-4 pt-4">
+                <div class="relative">
+                    <input type="text" id="global-search-input" placeholder="Cari pasal, istilah, bukti..." 
+                        class="w-full bg-navy-800/90 text-sm text-white placeholder-slate-400 border border-navy-600 rounded-lg pl-9 pr-3 py-2 focus:outline-none focus:border-gold-400 transition">
+                    <i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-slate-400 text-xs"></i>
+                </div>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="flex-1 px-4 py-4 space-y-1.5 overflow-y-auto" id="desktop-nav-links">
+                <!-- Populated by JS -->
+            </nav>
+
+            <!-- Progress Footer -->
+            <div class="p-4 bg-navy-950/80 border-t border-navy-800">
+                <div class="flex items-center justify-between text-xs mb-1.5">
+                    <span class="text-slate-300 font-medium">Progres Belajar</span>
+                    <span id="progress-text" class="text-gold-400 font-bold">1/6 Modul</span>
+                </div>
+                <div class="w-full bg-navy-800 rounded-full h-2 overflow-hidden">
+                    <div id="progress-bar" class="bg-gradient-to-r from-gold-500 to-gold-400 h-2 rounded-full transition-all duration-500" style="width: 16.6%"></div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Wrapper -->
+        <main class="flex-1 lg:pl-72 flex flex-col min-w-0">
+            <!-- Top Context Banner -->
+            <div class="bg-white border-b border-slate-200/80 px-4 sm:px-8 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 sticky top-[57px] lg:top-0 z-20 shadow-sm">
+                <div>
+                    <div class="flex items-center space-x-2 text-xs text-navy-600 font-medium">
+                        <span>Hukum Pidana & Konstitusi</span>
+                        <i class="fa-solid fa-chevron-right text-[10px] text-gold-600"></i>
+                        <span id="breadcrumb-current" class="text-gold-700 font-semibold">Ringkasan Eksekutif</span>
+                    </div>
+                    <h2 id="page-title" class="font-serif text-xl sm:text-2xl font-bold text-navy-900 mt-0.5">Ringkasan Eksekutif & Identitas Perkara</h2>
+                </div>
+                <div class="flex items-center space-x-2">
+                    <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-red-50 text-red-800 border border-red-200">
+                        <i class="fa-solid fa-gavel mr-1.5 text-red-600"></i> Amar: Ditolak Seluruhnya
+                    </span>
+                </div>
+            </div>
+
+            <!-- Search Results Dropdown Panel (Hidden by default) -->
+            <div id="search-results-panel" class="hidden mx-4 sm:mx-8 mt-4 bg-white rounded-xl border-2 border-gold-400 shadow-xl p-5 z-30">
+                <div class="flex items-center justify-between border-b border-slate-100 pb-3 mb-3">
+                    <h3 class="font-serif font-bold text-navy-900 text-base flex items-center">
+                        <i class="fa-solid fa-magnifying-glass text-gold-600 mr-2"></i> Hasil Pencarian Materi: "<span id="search-query-label" class="text-gold-700"></span>"
+                    </h3>
+                    <button id="close-search-btn" class="text-xs px-2.5 py-1 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">Tutup</button>
+                </div>
+                <div id="search-results-list" class="space-y-2.5 max-h-80 overflow-y-auto"></div>
+            </div>
+
+            <!-- Dynamic Section Container -->
+            <div class="flex-1 p-4 sm:p-8 max-w-6xl w-full mx-auto">
+
+                <!-- ========================================== -->
+                <!-- MODUL 1: RINGKASAN EKSEKUTIF (DASHBOARD)   -->
+                <!-- ========================================== -->
+                <section id="sec-dashboard" class="module-section fade-in space-y-6">
+                    <!-- Hero Banner Card -->
+                    <div class="legal-pattern rounded-2xl p-6 sm:p-8 text-white shadow-lg border border-gold-500/40 relative overflow-hidden">
+                        <div class="relative z-10 max-w-3xl">
+                            <div class="inline-flex items-center px-3 py-1 rounded-full bg-gold-500/20 border border-gold-400/50 text-gold-300 text-xs font-semibold tracking-wide uppercase mb-4">
+                                <i class="fa-solid fa-landmark mr-2"></i> Mahkamah Konstitusi Republik Indonesia
+                            </div>
+                            <h3 class="font-serif text-2xl sm:text-3xl font-bold leading-snug text-white mb-3">
+                                Putusan Nomor <span class="text-gold-400">28/PUU-XXIV/2026</span>
+                            </h3>
+                            <p class="text-slate-200 text-sm sm:text-base leading-relaxed mb-6">
+                                Pengujian Materiil Frasa <span class="italic font-semibold text-gold-200">"merugikan keuangan negara"</span> dalam Pasal 603 dan Pasal 604 Undang-Undang Nomor 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana (KUHP Baru) beserta Penjelasan Pasal 603 KUHP terhadap Pasal 28D ayat (1) UUD NRI Tahun 1945.
+                            </p>
+                            <div class="flex flex-wrap gap-3">
+                                <button onclick="navigateTo('pasal')" class="px-4 py-2.5 bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold text-sm rounded-xl transition shadow-md flex items-center">
+                                    <span>Mulai Bedah Pasal</span>
+                                    <i class="fa-solid fa-arrow-right ml-2"></i>
+                                </button>
+                                <button onclick="navigateTo('dialektika')" class="px-4 py-2.5 bg-navy-800/90 hover:bg-navy-700 text-white border border-gold-400/40 font-medium text-sm rounded-xl transition flex items-center">
+                                    <i class="fa-solid fa-scale-unbalanced mr-2 text-gold-400"></i>
+                                    <span>Lihat Ratio Decidendi MK</span>
+                                </button>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-building-columns hidden md:block absolute -right-6 -bottom-8 text-[180px] text-gold-400/10 pointer-events-none"></i>
+                    </div>
+
+                    <!-- Key Metadata Grid -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                        <div class="bg-white p-5 rounded-xl border border-slate-200/90 shadow-sm hover:border-gold-400 transition">
+                            <div class="w-10 h-10 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-calendar-check"></i>
+                            </div>
+                            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Kronologi Sidang</span>
+                            <p class="font-serif font-bold text-navy-900 text-base mt-1">2 Maret 2026</p>
+                            <p class="text-xs text-slate-600 mt-1">Registrasi: 14 Jan 2026 • Perbaikan: 9 Feb 2026 • RPH: 9 Feb 2026</p>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-xl border border-slate-200/90 shadow-sm hover:border-gold-400 transition">
+                            <div class="w-10 h-10 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-book-bookmark"></i>
+                            </div>
+                            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Objek Pengujian</span>
+                            <p class="font-serif font-bold text-navy-900 text-base mt-1">Pasal 603 & 604 KUHP</p>
+                            <p class="text-xs text-slate-600 mt-1">UU No. 1 Tahun 2023 (Khususnya frasa "merugikan keuangan negara" & Penjelasan Pasal 603)</p>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-xl border border-slate-200/90 shadow-sm hover:border-gold-400 transition">
+                            <div class="w-10 h-10 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Batu Uji Konstitusi</span>
+                            <p class="font-serif font-bold text-navy-900 text-base mt-1">Pasal 28D ayat (1)</p>
+                            <p class="text-xs text-slate-600 mt-1">UUD NRI 1945: Hak atas kepastian hukum yang adil & perlakuan sama di hadapan hukum</p>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-xl border border-slate-200/90 shadow-sm hover:border-gold-400 transition">
+                            <div class="w-10 h-10 rounded-lg bg-red-900 text-gold-300 flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-gavel"></i>
+                            </div>
+                            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Amar Putusan</span>
+                            <p class="font-serif font-bold text-red-800 text-base mt-1">Ditolak Seluruhnya</p>
+                            <p class="text-xs text-slate-600 mt-1">Legal standing diterima, namun pokok permohonan tidak beralasan menurut hukum</p>
+                        </div>
+                    </div>
+
+                    <!-- Para Pemohon & Kuasa Hukum -->
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                        <!-- Pemohon I -->
+                        <div class="bg-white rounded-xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between mb-4">
+                                    <span class="px-3 py-1 rounded-full bg-navy-900 text-gold-400 text-xs font-bold">PEMOHON I</span>
+                                    <span class="text-xs text-slate-500 font-medium"><i class="fa-solid fa-location-dot mr-1 text-gold-600"></i>Cilodong, Depok</span>
+                                </div>
+                                <h4 class="font-serif text-xl font-bold text-navy-900">Bernita Matondang</h4>
+                                <p class="text-xs font-semibold text-gold-700 uppercase tracking-wide mt-0.5 mb-3">Mahasiswa Ilmu Hukum & Pengelola Vendor UMKM</p>
+                                <p class="text-sm text-slate-600 leading-relaxed">
+                                    Menjalankan dan mengambil keputusan operasional usaha katering milik ibunya (Ibu Tukiyah) yang bermitra sebagai vendor pihak ketiga dengan instansi pemerintah daerah. Merasa terancam kriminalisasi dan <em>chilling effect</em> akibat ketidakjelasan standar audit kerugian negara.
+                                </p>
+                            </div>
+                            <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+                                <span>Bukti Terkait: P-3, P-5, P-7, P-8, P-9</span>
+                                <button onclick="navigateTo('legal-standing')" class="text-navy-700 font-semibold hover:text-gold-600">Detail Standing →</button>
+                            </div>
+                        </div>
+
+                        <!-- Pemohon II -->
+                        <div class="bg-white rounded-xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between mb-4">
+                                    <span class="px-3 py-1 rounded-full bg-navy-900 text-gold-400 text-xs font-bold">PEMOHON II</span>
+                                    <span class="text-xs text-slate-500 font-medium"><i class="fa-solid fa-location-dot mr-1 text-gold-600"></i>Cianjur, Jawa Barat</span>
+                                </div>
+                                <h4 class="font-serif text-xl font-bold text-navy-900">Vendy Setiawan</h4>
+                                <p class="text-xs font-semibold text-gold-700 uppercase tracking-wide mt-0.5 mb-3">Mahasiswa Hukum & Peserta Mentoring Calon Hakim</p>
+                                <p class="text-sm text-slate-600 leading-relaxed">
+                                    Peserta aktif pendidikan/mentoring persiapan seleksi Calon Hakim 2026 serta memiliki pengalaman kerja/magang di Kantor Pertanahan ATR/BPN Kab. Cianjur. Membutuhkan kepastian parameter normatif unsur delik korupsi agar kelak dapat memutus perkara secara adil dan bebas disparitas.
+                                </p>
+                            </div>
+                            <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+                                <span>Bukti Terkait: P-4, P-6, P-10, P-11</span>
+                                <button onclick="navigateTo('legal-standing')" class="text-navy-700 font-semibold hover:text-gold-600">Detail Standing →</button>
+                            </div>
+                        </div>
+
+                        <!-- Kuasa Hukum -->
+                        <div class="bg-navy-900 text-white rounded-xl border border-gold-500/40 p-6 shadow-sm flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between mb-4">
+                                    <span class="px-3 py-1 rounded-full bg-gold-500/20 border border-gold-400/50 text-gold-300 text-xs font-bold">KUASA HUKUM</span>
+                                    <i class="fa-solid fa-briefcase text-gold-400"></i>
+                                </div>
+                                <h4 class="font-serif text-xl font-bold text-white">Kantor Hukum Leo & Partners</h4>
+                                <p class="text-xs text-gold-300 mt-1 mb-3">Surat Kuasa Khusus bertanggal 5 Januari 2026 • Grand Slipi Tower Lt. 5 Unit F, Jakarta Barat</p>
+                                <ul class="text-xs text-slate-300 space-y-1.5">
+                                    <li><i class="fa-solid fa-user-tie text-gold-400 mr-2"></i>Zico Leonard Djagardo Simanjuntak, S.H.</li>
+                                    <li><i class="fa-solid fa-user-tie text-gold-400 mr-2"></i>Leon Maulana Mirza Pasha, S.H.</li>
+                                    <li><i class="fa-solid fa-user-tie text-gold-400 mr-2"></i>Priskila Octaviani, S.H.</li>
+                                    <li><i class="fa-solid fa-user-tie text-gold-400 mr-2"></i>Ratu Eka Shaira, S.H.</li>
+                                    <li><i class="fa-solid fa-user-tie text-gold-400 mr-2"></i>Ni Kadek Sri Yulianti, S.H.</li>
+                                    <li><i class="fa-solid fa-user-tie text-gold-400 mr-2"></i>Gusti Putu Agung Cinta Arya Diningrat, S.H.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Amar & Majelis Hakim Konstitusi -->
+                    <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+                        <div class="border-l-4 border-gold-500 pl-4 mb-6">
+                            <span class="text-xs font-bold uppercase tracking-widest text-gold-700">Konklusi & Amar Putusan</span>
+                            <h3 class="font-serif text-xl font-bold text-navy-900 mt-1">"Mengadili: Menolak permohonan para Pemohon untuk seluruhnya."</h3>
+                            <p class="text-sm text-slate-600 mt-1">
+                                Mahkamah menyimpulkan: (1) Mahkamah berwenang mengadili; (2) Para Pemohon memiliki kedudukan hukum (<em>legal standing</em>); (3) Pokok permohonan tidak beralasan menurut hukum untuk seluruhnya.
+                            </p>
+                        </div>
+
+                        <h4 class="text-sm font-bold text-navy-900 uppercase tracking-wider mb-4 flex items-center">
+                            <i class="fa-solid fa-users-rectangle text-gold-600 mr-2"></i> Susunan Majelis Hakim Konstitusi (9 Hakim)
+                        </h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
+                            <!-- Ketua -->
+                            <div class="p-3.5 rounded-xl bg-gold-50 border border-gold-300 flex items-center space-x-3">
+                                <div class="w-9 h-9 rounded-full bg-navy-900 text-gold-400 flex items-center justify-center font-serif font-bold text-sm shrink-0">1</div>
+                                <div>
+                                    <p class="font-bold text-navy-900 text-sm">Dr. Suhartoyo, S.H., M.H.</p>
+                                    <span class="text-[11px] font-semibold text-gold-700 uppercase">Ketua Merangkap Anggota</span>
+                                </div>
+                            </div>
+                            <!-- Anggota -->
+                            <div class="p-3.5 rounded-xl bg-cream-50 border border-slate-200 flex items-center space-x-3">
+                                <div class="w-9 h-9 rounded-full bg-navy-800 text-white flex items-center justify-center font-serif font-bold text-sm shrink-0">2</div>
+                                <div>
+                                    <p class="font-semibold text-navy-900 text-sm">Prof. Dr. Saldi Isra, S.H.</p>
+                                    <span class="text-[11px] text-slate-500">Hakim Anggota</span>
+                                </div>
+                            </div>
+                            <div class="p-3.5 rounded-xl bg-cream-50 border border-slate-200 flex items-center space-x-3">
+                                <div class="w-9 h-9 rounded-full bg-navy-800 text-white flex items-center justify-center font-serif font-bold text-sm shrink-0">3</div>
+                                <div>
+                                    <p class="font-semibold text-navy-900 text-sm">Dr. Daniel Yusmic P. Foekh</p>
+                                    <span class="text-[11px] text-slate-500">Hakim Anggota</span>
+                                </div>
+                            </div>
+                            <div class="p-3.5 rounded-xl bg-cream-50 border border-slate-200 flex items-center space-x-3">
+                                <div class="w-9 h-9 rounded-full bg-navy-800 text-white flex items-center justify-center font-serif font-bold text-sm shrink-0">4</div>
+                                <div>
+                                    <p class="font-semibold text-navy-900 text-sm">Prof. Dr. M. Guntur Hamzah</p>
+                                    <span class="text-[11px] text-slate-500">Hakim Anggota</span>
+                                </div>
+                            </div>
+                            <div class="p-3.5 rounded-xl bg-cream-50 border border-slate-200 flex items-center space-x-3">
+                                <div class="w-9 h-9 rounded-full bg-navy-800 text-white flex items-center justify-center font-serif font-bold text-sm shrink-0">5</div>
+                                <div>
+                                    <p class="font-semibold text-navy-900 text-sm">Prof. Dr. Anwar Usman, S.H.</p>
+                                    <span class="text-[11px] text-slate-500">Hakim Anggota</span>
+                                </div>
+                            </div>
+                            <div class="p-3.5 rounded-xl bg-cream-50 border border-slate-200 flex items-center space-x-3">
+                                <div class="w-9 h-9 rounded-full bg-navy-800 text-white flex items-center justify-center font-serif font-bold text-sm shrink-0">6</div>
+                                <div>
+                                    <p class="font-semibold text-navy-900 text-sm">Prof. Dr. Enny Nurbaningsih</p>
+                                    <span class="text-[11px] text-slate-500">Hakim Anggota</span>
+                                </div>
+                            </div>
+                            <div class="p-3.5 rounded-xl bg-cream-50 border border-slate-200 flex items-center space-x-3">
+                                <div class="w-9 h-9 rounded-full bg-navy-800 text-white flex items-center justify-center font-serif font-bold text-sm shrink-0">7</div>
+                                <div>
+                                    <p class="font-semibold text-navy-900 text-sm">Dr. Ridwan Mansyur, S.H.</p>
+                                    <span class="text-[11px] text-slate-500">Hakim Anggota</span>
+                                </div>
+                            </div>
+                            <div class="p-3.5 rounded-xl bg-cream-50 border border-slate-200 flex items-center space-x-3">
+                                <div class="w-9 h-9 rounded-full bg-navy-800 text-white flex items-center justify-center font-serif font-bold text-sm shrink-0">8</div>
+                                <div>
+                                    <p class="font-semibold text-navy-900 text-sm">Dr. Arsul Sani, S.H., M.Si.</p>
+                                    <span class="text-[11px] text-slate-500">Hakim Anggota</span>
+                                </div>
+                            </div>
+                            <div class="p-3.5 rounded-xl bg-cream-50 border border-slate-200 flex items-center space-x-3">
+                                <div class="w-9 h-9 rounded-full bg-navy-800 text-white flex items-center justify-center font-serif font-bold text-sm shrink-0">9</div>
+                                <div>
+                                    <p class="font-semibold text-navy-900 text-sm">Adies Kadir, S.H., M.Hum.</p>
+                                    <span class="text-[11px] text-slate-500">Hakim Anggota</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-4">Panitera Pengganti: <strong class="text-slate-700">Rizki Amalia</strong></p>
+                    </div>
+                </section>
+
+                <!-- ========================================== -->
+                <!-- MODUL 2: BEDAH PASAL & KOMPARASI NORMA     -->
+                <!-- ========================================== -->
+                <section id="sec-pasal" class="module-section hidden fade-in space-y-6">
+                    <!-- Interactive Highlight Controls -->
+                    <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm">
+                        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                            <div>
+                                <h3 class="font-serif text-lg font-bold text-navy-900">Eksplorasi & Komparasi Norma Delik Korupsi</h3>
+                                <p class="text-sm text-slate-600 mt-0.5">Bandingkan rumusan KUHP Baru (UU 1/2023) dengan UU Tipikor (UU 31/1999 jo. UU 20/2001) sebagaimana dianalisis MK dalam Paragraf [3.11.1].</p>
+                            </div>
+                            <div class="flex flex-wrap gap-2">
+                                <button id="btn-highlight-unsur" onclick="togglePasalHighlight('unsur')" class="px-3.5 py-2 rounded-xl text-xs font-semibold border border-gold-400 bg-gold-50 text-navy-900 hover:bg-gold-100 transition flex items-center">
+                                    <i class="fa-solid fa-highlighter text-gold-600 mr-1.5"></i> Sorot Unsur Delik (Sama)
+                                </button>
+                                <button id="btn-highlight-sanksi" onclick="togglePasalHighlight('sanksi')" class="px-3.5 py-2 rounded-xl text-xs font-semibold border border-navy-300 bg-navy-50 text-navy-900 hover:bg-navy-100 transition flex items-center">
+                                    <i class="fa-solid fa-scale-balanced text-navy-700 mr-1.5"></i> Sorot Ancaman Pidana (Berbeda)
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Legend Banner -->
+                        <div id="pasal-legend" class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap gap-4 text-xs">
+                            <span class="inline-flex items-center text-slate-600">
+                                <span class="w-3 h-3 rounded bg-gold-200 border border-gold-500 mr-2"></span>
+                                <strong>Sorotan Emas:</strong> Unsur delik identik (kodifikasi langsung dari UU Tipikor ke Bab XXXV KUHP Baru).
+                            </span>
+                            <span class="inline-flex items-center text-slate-600">
+                                <span class="w-3 h-3 rounded bg-sky-200 border border-sky-500 mr-2"></span>
+                                <strong>Sorotan Biru:</strong> Satu-satunya perbedaan (penyesuaian ancaman pidana minimum & kategori denda).
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Side-by-Side Comparison: Pasal 603 vs Pasal 2(1) -->
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                        <!-- Pasal 603 KUHP Baru -->
+                        <div class="bg-white rounded-2xl border-2 border-navy-900/15 overflow-hidden shadow-sm flex flex-col">
+                            <div class="bg-navy-900 text-white px-6 py-4 flex items-center justify-between">
+                                <div>
+                                    <span class="text-[11px] uppercase tracking-wider text-gold-400 font-bold">UU No. 1 Tahun 2023 (KUHP Baru)</span>
+                                    <h4 class="font-serif text-lg font-bold">Pasal 603 KUHP</h4>
+                                </div>
+                                <span class="px-2.5 py-1 rounded bg-gold-500/20 text-gold-300 text-xs font-semibold">Objek Uji</span>
+                            </div>
+                            <div class="p-6 flex-1 space-y-4">
+                                <blockquote class="text-sm sm:text-base text-slate-800 leading-relaxed font-serif bg-cream-50 p-4 rounded-xl border border-cream-200">
+                                    "<span class="hl-unsur transition-colors duration-300 rounded px-1">Setiap Orang yang secara melawan hukum melakukan perbuatan memperkaya diri sendiri, orang lain, atau Korporasi yang <strong>merugikan keuangan negara</strong> atau perekonomian negara</span>, dipidana dengan <span class="hl-sanksi transition-colors duration-300 rounded px-1">pidana penjara seumur hidup atau pidana penjara paling singkat 2 (dua) tahun dan paling lama 20 (dua puluh) tahun dan pidana denda paling sedikit kategori II dan paling banyak kategori VI</span>."
+                                </blockquote>
+                                <div class="bg-gold-50/80 border border-gold-300 rounded-xl p-4">
+                                    <h5 class="text-xs font-bold uppercase tracking-wider text-gold-800 mb-1 flex items-center">
+                                        <i class="fa-solid fa-circle-info mr-1.5"></i> Penjelasan Pasal 603 KUHP (Fokus Uji)
+                                    </h5>
+                                    <p class="text-sm text-navy-900 font-medium">
+                                        "Yang dimaksud dengan <span class="underline decoration-gold-500 decoration-2 font-bold">'merugikan keuangan negara'</span> adalah berdasarkan hasil pemeriksaan lembaga negara audit keuangan."
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Pasal 2 ayat (1) UU Tipikor -->
+                        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm flex flex-col">
+                            <div class="bg-slate-800 text-white px-6 py-4 flex items-center justify-between">
+                                <div>
+                                    <span class="text-[11px] uppercase tracking-wider text-slate-300 font-bold">UU No. 31/1999 jo. UU 20/2001</span>
+                                    <h4 class="font-serif text-lg font-bold">Pasal 2 ayat (1) UU Tipikor</h4>
+                                </div>
+                                <span class="px-2.5 py-1 rounded bg-white/10 text-slate-200 text-xs font-semibold">Norma Asal</span>
+                            </div>
+                            <div class="p-6 flex-1 space-y-4">
+                                <blockquote class="text-sm sm:text-base text-slate-800 leading-relaxed font-serif bg-slate-50 p-4 rounded-xl border border-slate-200">
+                                    "<span class="hl-unsur transition-colors duration-300 rounded px-1">Setiap orang yang secara melawan hukum melakukan perbuatan memperkaya diri sendiri atau orang lain atau suatu korporasi yang <strong>merugikan keuangan negara</strong> atau perekonomian negara</span>, dipidana dengan <span class="hl-sanksi transition-colors duration-300 rounded px-1">pidana penjara seumur hidup atau pidana penjara paling singkat 4 (empat) tahun dan paling lama 20 (dua puluh) tahun dan denda paling sedikit Rp 200.000.000,00 (dua ratus juta rupiah) dan paling banyak Rp 1.000.000.000,00 (satu miliar rupiah)</span>."
+                                </blockquote>
+                                <div class="bg-slate-100 border border-slate-200 rounded-xl p-4 text-xs text-slate-600">
+                                    <strong>Catatan Kodifikasi (Paragraf [3.11.1]):</strong> Pasal 603 KUHP menurunkan pidana penjara minimal dari 4 tahun menjadi 2 tahun dan mengubah nominal denda menjadi sistem kategori (Kategori II = Rp10 juta; Kategori VI = Rp2 miliar).
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Side-by-Side Comparison: Pasal 604 vs Pasal 3 -->
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                        <!-- Pasal 604 KUHP Baru -->
+                        <div class="bg-white rounded-2xl border-2 border-navy-900/15 overflow-hidden shadow-sm flex flex-col">
+                            <div class="bg-navy-900 text-white px-6 py-4 flex items-center justify-between">
+                                <div>
+                                    <span class="text-[11px] uppercase tracking-wider text-gold-400 font-bold">UU No. 1 Tahun 2023 (KUHP Baru)</span>
+                                    <h4 class="font-serif text-lg font-bold">Pasal 604 KUHP</h4>
+                                </div>
+                                <span class="px-2.5 py-1 rounded bg-gold-500/20 text-gold-300 text-xs font-semibold">Objek Uji</span>
+                            </div>
+                            <div class="p-6 flex-1">
+                                <blockquote class="text-sm sm:text-base text-slate-800 leading-relaxed font-serif bg-cream-50 p-4 rounded-xl border border-cream-200">
+                                    "<span class="hl-unsur transition-colors duration-300 rounded px-1">Setiap Orang yang dengan tujuan menguntungkan diri sendiri, orang lain, atau Korporasi menyalahgunakan kewenangan, kesempatan, atau sarana yang ada padanya karena jabatan atau kedudukan yang <strong>merugikan keuangan negara</strong> atau perekonomian negara</span>, dipidana dengan <span class="hl-sanksi transition-colors duration-300 rounded px-1">pidana penjara seumur hidup atau pidana penjara paling singkat 2 (dua) tahun dan paling lama 20 (dua puluh) tahun dan pidana denda paling sedikit kategori II dan paling banyak kategori VI</span>."
+                                </blockquote>
+                            </div>
+                        </div>
+
+                        <!-- Pasal 3 UU Tipikor -->
+                        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm flex flex-col">
+                            <div class="bg-slate-800 text-white px-6 py-4 flex items-center justify-between">
+                                <div>
+                                    <span class="text-[11px] uppercase tracking-wider text-slate-300 font-bold">UU No. 31/1999 jo. UU 20/2001</span>
+                                    <h4 class="font-serif text-lg font-bold">Pasal 3 UU Tipikor</h4>
+                                </div>
+                                <span class="px-2.5 py-1 rounded bg-white/10 text-slate-200 text-xs font-semibold">Norma Asal</span>
+                            </div>
+                            <div class="p-6 flex-1">
+                                <blockquote class="text-sm sm:text-base text-slate-800 leading-relaxed font-serif bg-slate-50 p-4 rounded-xl border border-slate-200">
+                                    "<span class="hl-unsur transition-colors duration-300 rounded px-1">Setiap orang yang dengan tujuan menguntungkan diri sendiri atau orang lain atau suatu korporasi, menyalahgunakan kewenangan, kesempatan atau sarana yang ada padanya karena jabatan atau kedudukan yang <strong>merugikan keuangan negara</strong> atau perekonomian negara</span>, dipidana dengan <span class="hl-sanksi transition-colors duration-300 rounded px-1">pidana penjara seumur hidup atau pidana penjara paling singkat 1 (satu) tahun dan paling lama 20 (dua puluh) tahun dan atau denda paling sedikit Rp 50.000.000,00 (lima puluh juta rupiah) dan paling banyak Rp 1.000.000.000,00 (satu miliar rupiah)</span>."
+                                </blockquote>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Konsep Konstitusional Frasa "Merugikan Keuangan Negara" -->
+                    <div class="bg-navy-900 text-white rounded-2xl p-6 sm:p-8 border border-gold-500/40 shadow-md">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 rounded-xl bg-gold-500 text-navy-950 flex items-center justify-center shrink-0 text-xl">
+                                <i class="fa-solid fa-lightbulb"></i>
+                            </div>
+                            <div class="space-y-3">
+                                <span class="text-xs font-bold uppercase tracking-widest text-gold-400">Doktrin Konstitusional MK (Mutatis Mutandis Putusan 25/PUU-XIV/2016 & 142/PUU-XXII/2024)</span>
+                                <h4 class="font-serif text-xl font-bold text-white">Pergeseran dari Delik Formil (<em>Potential Loss</em>) ke Delik Materiil (<em>Actual Loss</em>)</h4>
+                                <p class="text-sm text-slate-300 leading-relaxed">
+                                    MK menegaskan bahwa karena unsur delik Pasal 603 dan 604 KUHP sama persis dengan Pasal 2 ayat (1) dan Pasal 3 UU Tipikor, maka pendirian hukum MK sebelumnya berlaku <strong>mutatis mutandis</strong>:
+                                </p>
+                                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
+                                    <div class="bg-navy-800/90 border border-gold-500/30 rounded-xl p-4">
+                                        <p class="text-gold-400 font-bold text-sm mb-1">1. Konsepsi <em>Actual Loss</em></p>
+                                        <p class="text-xs text-slate-300 leading-relaxed">Kerugian negara tidak lagi dipahami sebagai perkiraan (<em>potential loss</em>), melainkan harus benar-benar sudah terjadi, nyata, dan pasti jumlahnya (<em>actual loss</em>) sesuai Pasal 1 angka 22 UU 1/2004.</p>
+                                    </div>
+                                    <div class="bg-navy-800/90 border border-gold-500/30 rounded-xl p-4">
+                                        <p class="text-gold-400 font-bold text-sm mb-1">2. Lembaga Audit Berwenang</p>
+                                        <p class="text-xs text-slate-300 leading-relaxed">Merujuk Pasal 23E ayat (1) UUD 1945 dan Pasal 10 ayat (1) UU 15/2006, lembaga negara yang berwenang memeriksa serta menetapkan jumlah kerugian negara adalah <strong>Badan Pemeriksa Keuangan (BPK)</strong>.</p>
+                                    </div>
+                                    <div class="bg-navy-800/90 border border-gold-500/30 rounded-xl p-4">
+                                        <p class="text-gold-400 font-bold text-sm mb-1">3. Hubungan Kausalitas & <em>Actus Reus</em></p>
+                                        <p class="text-xs text-slate-300 leading-relaxed">Kerugian negara merupakan implikasi langsung dari perbuatan melawan hukum (Pasal 603) atau penyalahgunaan kewenangan jabatan (Pasal 604) yang menguntungkan diri/orang lain/korporasi.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ========================================== -->
+                <!-- MODUL 3: SIMULASI & ANALISIS LEGAL STANDING -->
+                <!-- ========================================== -->
+                <section id="sec-legal-standing" class="module-section hidden fade-in space-y-6">
+                    <!-- Intro Banner -->
+                    <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-gold-700">Paragraf [3.4] – [3.7] Pertimbangan Hukum</span>
+                                <h3 class="font-serif text-xl font-bold text-navy-900 mt-1">Uji 5 Syarat Kerugian Konstitusional (Pasal 51 ayat (1) UU MK & PMK 7/2025)</h3>
+                                <p class="text-sm text-slate-600 mt-1">
+                                    Pilih subjek Pemohon di bawah ini untuk menganalisis bagaimana MK menilai <em>causal verband</em> dan mengapa <em>legal standing</em> mereka <strong>diterima</strong> meskipun pokok permohonannya ditolak.
+                                </p>
+                            </div>
+                            <!-- Selector Pemohon -->
+                            <div class="inline-flex rounded-xl bg-cream-200 p-1 shrink-0">
+                                <button id="tab-pemohon-1" onclick="selectPemohonStanding(1)" class="px-4 py-2 rounded-lg text-xs font-bold bg-navy-900 text-gold-400 shadow transition">
+                                    Pemohon I (Vendor UMKM)
+                                </button>
+                                <button id="tab-pemohon-2" onclick="selectPemohonStanding(2)" class="px-4 py-2 rounded-lg text-xs font-bold text-navy-900 hover:bg-white/60 transition">
+                                    Pemohon II (Calon Hakim)
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interactive 5-Criteria Simulator Card -->
+                    <div id="standing-analysis-container" class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+                        <!-- Rendered dynamically by JS -->
+                    </div>
+
+                    <!-- Daftar Alat Bukti (Bukti P-1 s.d. P-11) -->
+                    <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
+                            <div>
+                                <h4 class="font-serif text-lg font-bold text-navy-900 flex items-center">
+                                    <i class="fa-solid fa-folder-open text-gold-600 mr-2"></i> Daftar Alat Bukti Tertulis Para Pemohon (Bukti P-1 s.d. P-11)
+                                </h4>
+                                <p class="text-xs text-slate-500 mt-0.5">Disahkan dalam persidangan MK tanggal 9 Februari 2026 (Paragraf [2.2] & [3.9]).</p>
+                            </div>
+                            <div class="flex gap-1.5">
+                                <button onclick="filterBukti('all')" class="bukti-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-navy-900 text-white" data-filter="all">Semua (11)</button>
+                                <button onclick="filterBukti('umum')" class="bukti-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200" data-filter="umum">Norma</button>
+                                <button onclick="filterBukti('p1')" class="bukti-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200" data-filter="p1">Pemohon I</button>
+                                <button onclick="filterBukti('p2')" class="bukti-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200" data-filter="p2">Pemohon II</button>
+                            </div>
+                        </div>
+
+                        <div id="bukti-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ========================================== -->
+                <!-- MODUL 4: DIALEKTIKA ARGUMEN (RATIO DECIDENDI) -->
+                <!-- ========================================== -->
+                <section id="sec-dialektika" class="module-section hidden fade-in space-y-6">
+                    <!-- Issue Selector Tabs -->
+                    <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-6 shadow-sm">
+                        <span class="text-xs font-bold uppercase tracking-wider text-gold-700">Pokok Permohonan vs Pertimbangan Hukum MK</span>
+                        <h3 class="font-serif text-xl font-bold text-navy-900 mt-1 mb-4">Dialektika Konstitusional pada 4 Isu Utama</h3>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5" id="isu-tabs-container">
+                            <!-- Rendered by JS -->
+                        </div>
+                    </div>
+
+                    <!-- Split View: Dalil Pemohon vs Pertimbangan Hukum MK -->
+                    <div id="dialektika-split-view" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                        <!-- Rendered dynamically by JS -->
+                    </div>
+
+                    <!-- Interactive Table: Pejabat Pengelola Keuangan Negara vs Vendor Pihak Ketiga -->
+                    <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                        <div class="bg-navy-900 text-white p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-gold-400">Tabel Komparasi Subjek Hukum (Halaman 22–23 Putusan)</span>
+                                <h4 class="font-serif text-lg font-bold mt-0.5">Pejabat Pengelola Keuangan Negara vs. Vendor / Pihak Ketiga</h4>
+                            </div>
+                            <span class="text-xs bg-navy-800 border border-gold-500/40 text-gold-200 px-3 py-1.5 rounded-lg">
+                                13 Aspek Perbandingan
+                            </span>
+                        </div>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr class="bg-cream-200/70 text-navy-900 text-xs uppercase tracking-wider border-b border-slate-200">
+                                        <th class="py-3.5 px-4 font-bold w-1/4">Aspek Perbandingan</th>
+                                        <th class="py-3.5 px-4 font-bold w-[37.5%] border-l border-slate-200">Pejabat Pengelola Keuangan Negara</th>
+                                        <th class="py-3.5 px-4 font-bold w-[37.5%] border-l border-slate-200">Vendor / Pihak Ketiga</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="komparasi-subjek-tbody" class="divide-y divide-slate-200 text-sm">
+                                    <!-- Populated by JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ========================================== -->
+                <!-- MODUL 5: GLOSARIUM & FLASHCARDS INTERAKTIF -->
+                <!-- ========================================== -->
+                <section id="sec-glosarium" class="module-section hidden fade-in space-y-6">
+                    <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-gold-700">Kamus Istilah Yurisprudensi</span>
+                            <h3 class="font-serif text-xl font-bold text-navy-900 mt-1">Flashcards Istilah Hukum & Asas Latin</h3>
+                            <p class="text-sm text-slate-600 mt-0.5">Klik pada kartu mana saja untuk membalik dan membaca definisi serta relevansinya dalam Putusan MK No. 28/PUU-XXIV/2026.</p>
+                        </div>
+                        <div class="relative w-full md:w-72">
+                            <input type="text" id="glossary-filter-input" placeholder="Filter istilah hukum..." 
+                                class="w-full bg-cream-50 border border-slate-300 rounded-xl pl-9 pr-3 py-2 text-sm focus:outline-none focus:border-navy-700">
+                            <i class="fa-solid fa-filter absolute left-3 top-3 text-slate-400 text-xs"></i>
+                        </div>
+                    </div>
+
+                    <div id="flashcards-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                        <!-- Populated by JS -->
+                    </div>
+                </section>
+
+                <!-- ========================================== -->
+                <!-- MODUL 6: KUIS EVALUASI PEMAHAMAN           -->
+                <!-- ========================================== -->
+                <section id="sec-kuis" class="module-section hidden fade-in space-y-6">
+                    <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-slate-200">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-gold-700">Evaluasi Capaian Pembelajaran</span>
+                                <h3 class="font-serif text-xl font-bold text-navy-900 mt-1">Kuis Analisis Putusan MK No. 28/PUU-XXIV/2026</h3>
+                                <p class="text-sm text-slate-600 mt-0.5">Uji pemahaman Anda terhadap legal standing, doktrin <em>actual loss</em>, <em>mens rea</em>, dan <em>ratio decidendi</em> Majelis Hakim.</p>
+                            </div>
+                            <div class="flex items-center space-x-3 bg-navy-900 text-white px-4 py-2.5 rounded-xl shrink-0">
+                                <i class="fa-solid fa-award text-gold-400 text-xl"></i>
+                                <div>
+                                    <span class="text-[11px] text-slate-300 block">Skor Anda</span>
+                                    <span id="quiz-score-badge" class="font-bold text-base text-gold-400">0 / 10</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Quiz Questions Container -->
+                        <div id="quiz-container" class="mt-6 space-y-6">
+                            <!-- Rendered by JS -->
+                        </div>
+
+                        <!-- Quiz Final Summary Banner -->
+                        <div id="quiz-result-summary" class="hidden mt-8 p-6 rounded-2xl bg-navy-900 text-white border border-gold-500/50">
+                            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                                <div>
+                                    <span class="text-xs font-bold uppercase tracking-widest text-gold-400">Hasil Akhir Evaluasi</span>
+                                    <h4 id="quiz-final-title" class="font-serif text-2xl font-bold mt-1">Luar Biasa!</h4>
+                                    <p id="quiz-final-desc" class="text-sm text-slate-300 mt-1">Anda telah menjawab seluruh pertanyaan evaluasi.</p>
+                                </div>
+                                <button onclick="resetQuiz()" class="px-5 py-2.5 bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-sm rounded-xl transition shrink-0">
+                                    <i class="fa-solid fa-rotate-right mr-1.5"></i> Ulangi Kuis
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- Footer -->
+            <footer class="bg-white border-t border-slate-200 px-4 sm:px-8 py-5 text-center sm:text-left">
+                <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+                    <p>Platform Pembelajaran Interaktif • Disusun berdasarkan <strong>Salinan Putusan Mahkamah Konstitusi RI Nomor 28/PUU-XXIV/2026</strong>.</p>
+                    <p class="text-navy-800 font-medium">Demi Keadilan Berdasarkan Ketuhanan Yang Maha Esa</p>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <!-- JavaScript Application Logic -->
+    <script>
+        // ==========================================
+        // 1. DATA REPOSITORY (BERDASARKAN PUTUSAN)
+        // ==========================================
+        const modulesMeta = [
+            { id: 'dashboard', title: 'Ringkasan Eksekutif', fullTitle: 'Ringkasan Eksekutif & Identitas Perkara', icon: 'fa-landmark' },
+            { id: 'pasal', title: 'Bedah Pasal & Norma', fullTitle: 'Bedah Pasal & Komparasi Norma Delik', icon: 'fa-book-open-reader' },
+            { id: 'legal-standing', title: 'Analisis Legal Standing', fullTitle: 'Simulasi & Analisis 5 Syarat Legal Standing', icon: 'fa-user-check' },
+            { id: 'dialektika', title: 'Dialektika Argumen MK', fullTitle: 'Dialektika: Dalil Pemohon vs Pertimbangan Hukum MK', icon: 'fa-scale-unbalanced' },
+            { id: 'glosarium', title: 'Glosarium & Flashcards', fullTitle: 'Glosarium Istilah Hukum & Asas Latin', icon: 'fa-layer-group' },
+            { id: 'kuis', title: 'Kuis Evaluasi', fullTitle: 'Kuis Evaluasi Pemahaman Putusan MK', icon: 'fa-clipboard-question' }
+        ];
+
+        const standingData = {
+            1: {
+                badge: 'PEMOHON I',
+                nama: 'Bernita Matondang',
+                profil: 'Mahasiswa Ilmu Hukum (Bukti P-5) & Pengelola Operasional Usaha Katering UMKM milik Ibu Tukiyah (Bukti P-7, P-8, P-9) yang bermitra dengan instansi pemerintah daerah.',
+                kesimpulanMK: 'DITERIMA — Pemohon I berhasil membuktikan kerugian konstitusional yang spesifik dan aktual karena berlakunya norma a quo memaksanya membatasi kegiatan usaha yang menggunakan dana publik akibat ketidakpastian standar kepatuhan hukum.',
+                syarat: [
+                    {
+                        no: 'Syarat A',
+                        judul: 'Adanya Hak Konstitusional yang Diberikan UUD NRI 1945',
+                        uraian: 'Pemohon I memiliki hak atas pengakuan, jaminan, perlindungan, dan kepastian hukum yang adil serta perlakuan yang sama di hadapan hukum sebagaimana dijamin Pasal 28D ayat (1) UUD NRI 1945.'
+                    },
+                    {
+                        no: 'Syarat B',
+                        judul: 'Hak Konstitusional Dianggap Dirugikan oleh UU yang Diuji',
+                        uraian: 'Berlakunya frasa "merugikan keuangan negara" dalam Pasal 603 dan 604 KUHP beserta Penjelasan Pasal 603 dianggap menempatkan Pemohon I sebagai vendor pihak ketiga pada posisi rentan kriminalisasi tanpa standar kepatuhan yang dapat diketahui sejak awal.'
+                    },
+                    {
+                        no: 'Syarat C',
+                        judul: 'Kerugian Bersifat Spesifik (Khusus) dan Aktual / Potensial',
+                        uraian: 'Bersifat spesifik dan aktual karena Pemohon I secara nyata menahan diri dan membatasi penerimaan pesanan katering dari instansi pemerintah daerah (chilling effect & defensive management) meski sebelumnya mampu melaksanakannya.'
+                    },
+                    {
+                        no: 'Syarat D',
+                        judul: 'Adanya Hubungan Sebab-Akibat (Causal Verband)',
+                        uraian: 'Ketidakjelasan lembaga audit, mekanisme pemeriksaan, dan batas tanggung jawab vendor dalam Penjelasan Pasal 603 KUHP secara langsung memaksa Pemohon I membatasi kegiatan usahanya demi menghindari risiko hukum dan reputasi.'
+                    },
+                    {
+                        no: 'Syarat E',
+                        judul: 'Kemungkinan Pemulihan jika Permohonan Dikabulkan',
+                        uraian: 'Apabila MK mengabulkan permohonan dengan menegaskan standar pembuktian kerugian negara yang terbuka dan dinilai independen oleh hakim, ketidakpastian hukum yang dialami Pemohon I dalam menjalankan usaha dengan instansi publik tidak akan terjadi lagi.'
+                    }
+                ]
+            },
+            2: {
+                badge: 'PEMOHON II',
+                nama: 'Vendy Setiawan',
+                profil: 'Mahasiswa Ilmu Hukum (Bukti P-6), Peserta Aktif Bimbingan/Mentoring Seleksi Calon Hakim 2026 (Bukti P-10), serta memiliki pengalaman di Kantor Pertanahan ATR/BPN Kab. Cianjur (Bukti P-11).',
+                kesimpulanMK: 'DITERIMA — Sebagai calon hakim yang berada dalam trajectory jabatan kehakiman yang nyata, ketidakjelasan parameter normatif unsur delik menempatkan Pemohon II pada ketidakpastian profesional yang nyata (potential but inevitable injury).',
+                syarat: [
+                    {
+                        no: 'Syarat A',
+                        judul: 'Adanya Hak Konstitusional yang Diberikan UUD NRI 1945',
+                        uraian: 'Pemohon II dijamin haknya atas kepastian hukum yang adil dalam Pasal 28D ayat (1) UUD NRI 1945 sebagai landasan menjalankan fungsi kekuasaan kehakiman kelak.'
+                    },
+                    {
+                        no: 'Syarat B',
+                        judul: 'Hak Konstitusional Dianggap Dirugikan oleh UU yang Diuji',
+                        uraian: 'Ketidakjelasan parameter unsur "merugikan keuangan negara" menyebabkan Pemohon II sebagai calon hakim tidak memiliki pedoman normatif yang tegas untuk membedakan maladministrasi, kesalahan kebijakan (policy error), dan tindak pidana korupsi.'
+                    },
+                    {
+                        no: 'Syarat C',
+                        judul: 'Kerugian Bersifat Spesifik (Khusus) dan Aktual / Potensial',
+                        uraian: 'Bersifat potensial yang menurut penalaran wajar pasti akan terjadi (potential but inevitable injury) karena hakim terikat asas ius curia novit (tidak boleh menolak perkara dengan alasan hukum tidak jelas).'
+                    },
+                    {
+                        no: 'Syarat D',
+                        judul: 'Adanya Hubungan Sebab-Akibat (Causal Verband)',
+                        uraian: 'Konstruksi norma Pasal 603 & 604 KUHP yang tidak merinci standar penilaian kerugian negara secara langsung memengaruhi proses pendidikan/penalaran hukum Pemohon II dan berpotensi menimbulkan disparitas putusan serta persoalan etik kehakiman.'
+                    },
+                    {
+                        no: 'Syarat E',
+                        judul: 'Kemungkinan Pemulihan jika Permohonan Dikabulkan',
+                        uraian: 'Dengan adanya pemaknaan konstitusional dari MK terhadap frasa "merugikan keuangan negara", Pemohon II memperoleh kepastian parameter normatif dalam memutus perkara secara independen dan adil.'
+                    }
+                ]
+            }
+        };
+
+        const buktiList = [
+            { kode: 'Bukti P-1', kategori: 'umum', judul: 'Fotokopi UUD NRI Tahun 1945', ket: 'Dasar pengujian konstitusionalitas (Batu Uji Pasal 28D ayat (1)).' },
+            { kode: 'Bukti P-2', kategori: 'umum', judul: 'Fotokopi UU No. 1 Tahun 2023 tentang KUHP', ket: 'Objek pengujian materiil (Pasal 603, Penjelasan Pasal 603, dan Pasal 604).' },
+            { kode: 'Bukti P-3', kategori: 'p1', judul: 'Fotokopi KTP atas nama Bernita Matondang', ket: 'Membuktikan status perorangan Warga Negara Indonesia (Pemohon I).' },
+            { kode: 'Bukti P-4', kategori: 'p2', judul: 'Fotokopi KTP atas nama Vendy Setiawan', ket: 'Membuktikan status perorangan Warga Negara Indonesia (Pemohon II).' },
+            { kode: 'Bukti P-5', kategori: 'p1', judul: 'Fotokopi Data Mahasiswa Bernita Matondang', ket: 'Membuktikan status Pemohon I sebagai Mahasiswa Ilmu Hukum.' },
+            { kode: 'Bukti P-6', kategori: 'p2', judul: 'Fotokopi KTM atas nama Vendy Setiawan', ket: 'Membuktikan status Pemohon II sebagai Mahasiswa Ilmu Hukum.' },
+            { kode: 'Bukti P-7', kategori: 'p1', judul: 'Surat Keterangan Usaha atas nama Tukiyah', ket: 'Bertanggal 16-10-2019 dari Kantor Lurah Cilodong, Kota Depok (legalitas usaha katering).' },
+            { kode: 'Bukti P-8', kategori: 'p1', judul: 'Surat Pernyataan atas nama Tukiyah', ket: 'Bertanggal 20 Januari 2026 mengenai peran Pemohon I sebagai pengambil keputusan operasional usaha.' },
+            { kode: 'Bukti P-9', kategori: 'p1', judul: 'Tangkapan Layar Percakapan dengan Bu Safina Gladis', ket: 'Bukti faktual interaksi/kegiatan usaha vendor dengan penggunaan dana publik instansi.' },
+            { kode: 'Bukti P-10', kategori: 'p2', judul: 'Tangkapan Layar GRUP I MENTORING CAKIM 2026', ket: 'Membuktikan keikutsertaan aktif Pemohon II dalam pembinaan persiapan seleksi Calon Hakim.' },
+            { kode: 'Bukti P-11', kategori: 'p2', judul: 'Surat Perintah Kantor Pertanahan Kab. Cianjur', ket: 'Nomor 365/SP-32.03/UP.02.03/VII/2025 (16 Juli 2025), bukti pengalaman di lingkungan ATR/BPN.' }
+        ];
+
+        const isuDialektika = [
+            {
+                id: 'isu1',
+                shortTitle: 'Isu 1: Lembaga Audit & Lex Certa',
+                fullTitle: 'Kepastian Lembaga Audit & Asas Lex Certa dalam Penjelasan Pasal 603 KUHP',
+                paragraf: 'Paragraf [3.11.2]',
+                pemohon: [
+                    'Penjelasan Pasal 603 KUHP hanya menyebut kerugian negara ditentukan "berdasarkan hasil pemeriksaan lembaga negara audit keuangan" tanpa menyebutkan secara tegas lembaga mana yang dimaksud.',
+                    'Penjelasan tersebut tidak lagi sekadar menjelaskan, melainkan membentuk norma baru yang bersifat limitatif, tidak mengatur tahap proses hukum audit harus ada, serta mengaburkan kewenangan hakim menilai alat bukti lain.',
+                    'Ketidakjelasan otoritas, mekanisme, dan standar penilaian kerugian melanggar asas lex certa dan Pasal 28D ayat (1) UUD NRI 1945.'
+                ],
+                mk: [
+                    'Merujuk Putusan MK No. 25/PUU-XIV/2016 dan Pasal 1 angka 22 UU 1/2004 tentang Perbendaharaan Negara, Indonesia menganut konsepsi kerugian negara dalam arti delik materiil (actual loss): kekurangan uang, surat berharga, dan barang yang nyata dan pasti jumlahnya.',
+                    'Berdasarkan Pasal 23E ayat (1) UUD NRI 1945 dan Pasal 10 ayat (1) UU No. 15 Tahun 2006 tentang BPK, lembaga negara yang berwenang memeriksa pengelolaan keuangan negara serta menilai dan/atau menetapkan jumlah kerugian negara adalah Badan Pemeriksa Keuangan (BPK).',
+                    'Terjadinya kerugian negara merupakan implikasi kausalitas dari perbuatan melawan hukum (Pasal 603) dan penyalahgunaan kewenangan (Pasal 604), sehingga dalil ketidakpastian norma tidak beralasan menurut hukum.'
+                ]
+            },
+            {
+                id: 'isu2',
+                shortTitle: 'Isu 2: Vendor & Over-Criminalization',
+                fullTitle: 'Kriminalisasi Vendor Pihak Ketiga, Mens Rea, dan Over-Criminalization',
+                paragraf: 'Paragraf [3.11.4]',
+                pemohon: [
+                    'Pasal 603 & 604 KUHP menyamaratakan Pejabat Publik yang memiliki fiduciary duty atas keuangan negara dengan Vendor Pihak Ketiga yang hanya terikat hubungan perdata (privity of contract).',
+                    'Vendor tidak memiliki akses terhadap sistem perencanaan anggaran internal instansi, sehingga menimbulkan inequality of arms dan stigmatisasi sebelum pembuktian (punishment without trial).',
+                    'Hasil audit hanya menunjukkan selisih angka administratif tanpa membuktikan niat jahat (mens rea), memicu chilling effect dan defensive management bagi pelaku usaha beriktikad baik.'
+                ],
+                mk: [
+                    'Merujuk Putusan MK No. 142/PUU-XXII/2024, unsur "secara melawan hukum" (Pasal 603) dan "menyalahgunakan kewenangan..." (Pasal 604) telah merepresentasikan actus reus sekaligus mengandung unsur kesengajaan / kehendak jahat (mens rea / willens en wetens).',
+                    'Penilaian ada tidaknya mens rea merupakan kewenangan hakim di persidangan. Sifat "merugikan keuangan negara" tidak dapat serta-merta memidana seseorang atau korporasi apabila tidak terbukti adanya iktikad tidak baik atau perbuatan melawan hukum.',
+                    'Vendor yang beriktikad baik dan hanya melaksanakan prestasi kontraktual tanpa niat jahat atau persekongkolan tidak akan dijatuhi pidana korupsi.'
+                ]
+            },
+            {
+                id: 'isu3',
+                shortTitle: 'Isu 3: Primum vs Ultimum Remedium',
+                fullTitle: 'Kedudukan Hukum Pidana sebagai Primum Remedium vs Ultimum Remedium',
+                paragraf: 'Paragraf [3.11.3]',
+                pemohon: [
+                    'Hukum pidana secara doktrinal adalah ultimum remedium (upaya terakhir). Namun ketiadaan batas subjek dalam Pasal 603 & 604 KUHP menjadikannya primum remedium (upaya pertama).',
+                    'Sengketa keperdataan, wanprestasi kontrak pengadaan, atau kesalahan administratif pejabat di hulu dengan mudah ditarik ke ranah pidana korupsi berdasarkan temuan audit semata.'
+                ],
+                mk: [
+                    'Berdasarkan UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan (Pasal 20 ayat (4), Pasal 21, Pasal 70 ayat (3), Pasal 80 ayat (4)) serta Putusan MK No. 25/PUU-XIV/2016, kesalahan administratif yang menimbulkan kerugian negara diselesaikan terlebih dahulu secara administratif.',
+                    'Peradilan Tata Usaha Negara (PTUN) berwenang menguji ada tidaknya penyalahgunaan wewenang pejabat pemerintahan.',
+                    'Apabila terbukti terdapat unsur pidana untuk memperoleh keuntungan secara tidak sah, barulah diproses secara pidana. Dengan demikian, sanksi pidana dalam Pasal 603 dan 604 KUHP tetap berkedudukan sebagai ultimum remedium.'
+                ]
+            },
+            {
+                id: 'isu4',
+                shortTitle: 'Isu 4: Komparasi Asing & Revisi DPR',
+                fullTitle: 'Perbandingan Hukum Internasional & Dorongan Pengkajian Ulang ke DPR',
+                paragraf: 'Paragraf [3.11.4] & [3.12]',
+                pemohon: [
+                    'Merujuk False Claims Act (Amerika Serikat) yang mensyaratkan pembuktian knowing violations (penipuan sadar) dan prinsip Untreue (§ 266 StGB Jerman) yang membatasi pidana pada pihak ber-special legal duty.',
+                    'Merujuk Pasal 9 UNCAC (UU 7/2006) tentang transparansi pengadaan publik dan doktrin Business Judgment Rule yang melindungi keputusan bisnis beriktikad baik dari kriminalisasi.'
+                ],
+                mk: [
+                    'MK menegaskan bahwa sistem hukum Indonesia telah mensyaratkan pembuktian actus reus dan mens rea secara ketat oleh hakim serta menyelaraskan konsepsi actual loss dengan UNCAC.',
+                    'PENTING (Paragraf [3.12]): Mengutip Putusan MK No. 142/PUU-XXII/2024, MK memahami adanya diskursus potensi tafsir tidak tunggal dan disparitas penegakan hukum. Karena perumusan norma pidana merupakan kewenangan pembentuk undang-undang (open legal policy) dan UU Tipikor masuk Prolegnas 2025–2029, MK mendorong DPR dan Pemerintah memprioritaskan pengkajian komprehensif dan merumuskan ulang norma tipikor agar lebih berkepastian hukum tanpa melemahkan pemberantasan extraordinary crime.'
+                ]
+            }
+        ];
+
+        const komparasiSubjekData = [
+            { aspek: 'Status Hukum', pejabat: 'Subjek hukum publik', vendor: 'Subjek hukum privat' },
+            { aspek: 'Dasar Hubungan Hukum', pejabat: 'Jabatan dan kewenangan yang diberikan oleh peraturan perundang-undangan', vendor: 'Perjanjian perdata (kontrak pengadaan barang/jasa)' },
+            { aspek: 'Kewenangan Anggaran', pejabat: 'Memiliki kewenangan merencanakan, mengalokasikan, dan/atau mencairkan anggaran', vendor: 'Tidak memiliki kewenangan anggaran' },
+            { aspek: 'Fiduciary Duty terhadap Keuangan Negara', pejabat: 'Ada, melekat pada jabatan publik', vendor: 'Tidak ada' },
+            { aspek: 'Akses terhadap Sistem Keuangan Negara', pejabat: 'Penuh, termasuk dokumen perencanaan dan pengendalian intern', vendor: 'Tidak memiliki akses' },
+            { aspek: 'Ruang Diskresi Pengambilan Keputusan', pejabat: 'Ada, bersifat administratif dan strategis', vendor: 'Tidak ada, terbatas pada pelaksanaan teknis kontrak' },
+            { aspek: 'Sumber Potensi Kesalahan', pejabat: 'Kesalahan perencanaan, penganggaran, dan/atau pengawasan', vendor: 'Pelaksanaan teknis sesuai spesifikasi kontrak' },
+            { aspek: 'Standar Pertanggungjawaban', pejabat: 'Publik dan administratif', vendor: 'Perdata dan kontraktual' },
+            { aspek: 'Kemampuan Mengendalikan Kerugian Negara', pejabat: 'Ada', vendor: 'Tidak ada' },
+            { aspek: 'Risiko Kriminalisasi dalam Norma a quo', pejabat: 'Sewajarnya tinggi', vendor: 'Seharusnya dibatasi' },
+            { aspek: 'Posisi terhadap Unsur "Merugikan Keuangan Negara"', pejabat: 'Subjek utama yang relevan', vendor: 'Pihak eksternal, tidak langsung' },
+            { aspek: 'Dampak Hukum jika Terjadi Audit Kerugian', pejabat: 'Dapat dimintai pertanggungjawaban jabatan', vendor: 'Berpotensi terseret tanpa kewenangan' },
+            { aspek: 'Keadilan Penerapan Pasal 603 & 604 KUHP', pejabat: 'Proporsional', vendor: 'Tidak proporsional (menurut dalil Pemohon)' }
+        ];
+
+        const glossaryTerms = [
+            { term: 'Legal Standing', category: 'Hukum Acara MK', def: 'Kedudukan hukum pihak yang menganggap hak dan/atau kewenangan konstitusionalnya dirugikan oleh berlakunya suatu undang-undang (Pasal 51 ayat (1) UU MK).' },
+            { term: 'Causal Verband', category: 'Hukum Acara MK', def: 'Hubungan sebab-akibat yang langsung dan logis antara kerugian konstitusional yang didalilkan Pemohon dengan berlakunya norma undang-undang yang diuji.' },
+            { term: 'Lex Certa', category: 'Asas Hukum Pidana', def: 'Asas turunan dari prinsip legalitas yang mewajibkan rumusan tindak pidana dalam undang-undang disusun secara jelas, rinci, tegas, dan tidak multitafsir.' },
+            { term: 'Actual Loss vs Potential Loss', category: 'Hukum Tipikor', def: 'Actual loss adalah kerugian negara yang benar-benar sudah terjadi, nyata, dan pasti jumlahnya (delik materiil), menggantikan konsep potential loss (perkiraan kerugian / delik formil) sejak Putusan MK 25/PUU-XIV/2016.' },
+            { term: 'Ultimum Remedium vs Primum Remedium', category: 'Asas Hukum Pidana', def: 'Ultimum remedium menempatkan hukum pidana sebagai senjata/upaya terakhir setelah sanksi administratif atau perdata tidak memadai; sedangkan primum remedium menjadikannya upaya pertama.' },
+            { term: 'Mens Rea & Actus Reus', category: 'Hukum Pidana', def: 'Mens rea adalah sikap batin atau niat jahat pelaku (kesalahan); Actus reus adalah perbuatan fisik yang dilarang undang-undang. Keduanya wajib terbukti untuk pemidanaan korupsi.' },
+            { term: 'Willens en Wetens', category: 'Doktrin Pidana', def: 'Istilah bahasa Belanda yang berarti "menghendaki dan mengetahui" — standar kesengajaan di mana pelaku sadar dan menghendaki akibat dari perbuatannya.' },
+            { term: 'Fiduciary Duty', category: 'Hukum Publik & Korporasi', def: 'Kewajiban hukum dan moral yang melekat pada pemegang amanah (seperti pejabat pengelola anggaran) untuk bertindak penuh kehati-hatian demi kepentingan negara.' },
+            { term: 'Privity of Contract', category: 'Hukum Perdata', def: 'Asas doktrin kontrak yang menyatakan bahwa perjanjian hanya mengikat dan menimbulkan hak serta kewajiban bagi para pihak yang membuatnya (pacta sunt servanda).' },
+            { term: 'Inequality of Arms', category: 'Hukum Acara / HAM', def: 'Ketidakseimbangan posisi prosedural antara pihak yang berhadapan dalam proses hukum (misal: vendor tidak punya akses dokumen audit internal pemerintah).' },
+            { term: 'Chilling Effect', category: 'Sosiologi Hukum', def: 'Efek gentar atau ketakutan yang menghambat warga negara/pelaku usaha melakukan aktivitas yang sah secara hukum karena ancaman sanksi pidana yang tidak pasti.' },
+            { term: 'Mutatis Mutandis', category: 'Terminologi Putusan', def: 'Frasa Latin yang berarti "dengan perubahan-perubahan yang diperlukan" — digunakan MK untuk menerapkan pertimbangan Putusan UU Tipikor ke Pasal 603 & 604 KUHP Baru.' },
+            { term: 'Ratio Decidendi', category: 'Teori Peradilan', def: 'Alasan atau pertimbangan hukum utama yang menjadi dasar pijakan hakim dalam menjatuhkan amar putusan dan memiliki kekuatan mengikat sebagai preseden.' },
+            { term: 'Ex Aequo Et Bono', category: 'Petitum / Peradilan', def: 'Frasa Latin dalam petitum permohonan yang berarti "menurut keadilan dan kepatutan" — memohon hakim memutus seadil-adilnya apabila berpendapat lain.' }
+        ];
+
+        const quizQuestions = [
+            {
+                q: '1. Apa alasan utama Mahkamah Konstitusi menerima kedudukan hukum (legal standing) Pemohon I (Bernita Matondang) dalam Putusan Nomor 28/PUU-XXIV/2026?',
+                options: [
+                    'Karena Pemohon I sedang berstatus sebagai terdakwa dalam kasus korupsi pengadaan barang.',
+                    'Karena Pemohon I secara faktual mengelola usaha katering UMKM yang bermitra dengan instansi pemerintah dan terpaksa membatasi kegiatan usahanya akibat ketidakpastian standar kepatuhan norma a quo.',
+                    'Karena Pemohon I merupakan anggota Badan Pemeriksa Keuangan (BPK) yang berwenang mengaudit keuangan daerah.',
+                    'Karena Pemohon I mewakili asosiasi pengusaha nasional sebagai badan hukum privat.'
+                ],
+                correct: 1,
+                explanation: 'Rujukan Paragraf [3.6]: MK menilai Pemohon I membuktikan secara spesifik dan aktual bahwa ia membantu mengelola usaha ibunya sebagai vendor dana publik dan membatasi aktivitas usahanya akibat ketidakpastian norma a quo, sehingga memenuhi syarat causal verband.'
+            },
+            {
+                q: '2. Mengapa Pemohon II (Vendy Setiawan) dinilai memiliki kerugian konstitusional yang bersifat "potential but inevitable injury"?',
+                options: [
+                    'Karena ia pernah dijatuhi sanksi administratif saat magang di Kantor Pertanahan ATR/BPN Cianjur.',
+                    'Karena ia adalah mahasiswa hukum yang sedang mengikuti pendidikan/mentoring Calon Hakim 2026, sehingga kelak wajib menerapkan dan menafsirkan norma tersebut tanpa boleh menolak perkara.',
+                    'Karena ia merupakan kuasa hukum dari Pemohon I dalam persidangan di Mahkamah Konstitusi.',
+                    'Karena ia berencana mendirikan perusahaan katering setelah lulus kuliah.'
+                ],
+                correct: 1,
+                explanation: 'Rujukan Paragraf [3.6] & Duduk Perkara poin q-t: Pemohon II berada dalam trajectory jabatan kehakiman yang nyata dan terikat asas bahwa hakim tidak boleh menolak perkara dengan alasan norma tidak jelas, sehingga kejelasan unsur delik adalah kebutuhan struktural.'
+            },
+            {
+                q: '3. Menurut pertimbangan hukum MK dalam Paragraf [3.11.1], di manakah letak perbedaan antara Pasal 603 & Pasal 604 KUHP Baru dengan Pasal 2 ayat (1) & Pasal 3 UU Tipikor?',
+                options: [
+                    'Pada penghapusan unsur "merugikan keuangan negara" di dalam KUHP Baru.',
+                    'Pada penambahan syarat bahwa pelaku harus berstatus sebagai penyelenggara negara.',
+                    'Hanya terletak pada ancaman sanksi pidananya, sedangkan unsur-unsur deliknya sama persis.',
+                    'Pada peralihan kewenangan penyidikan dari KPK dan Kejaksaan sepenuhnya ke Kepolisian.'
+                ],
+                correct: 2,
+                explanation: 'Rujukan Paragraf [3.11.1]: MK menegaskan perbedaan antara Pasal 2 ayat (1) & Pasal 3 UU Tipikor dengan Pasal 603 & Pasal 604 UU 1/2023 hanya terletak pada ancaman sanksi pidana (penjara minimal dan kategori denda), sedangkan unsur deliknya tidak ada perbedaan.'
+            },
+            {
+                q: '4. Lembaga negara manakah yang ditegaskan oleh MK dalam Paragraf [3.11.2] sebagai pihak yang berwenang memeriksa pengelolaan keuangan negara dan menetapkan jumlah kerugian negara?',
+                options: [
+                    'Komisi Pemberantasan Korupsi (KPK)',
+                    'Badan Pemeriksa Keuangan (BPK)',
+                    'Inspektorat Jenderal Kementerian Keuangan',
+                    'Akuntan Publik Independen yang ditunjuk vendor'
+                ],
+                correct: 1,
+                explanation: 'Rujukan Paragraf [3.11.2]: Mengacu Penjelasan Pasal 603 UU 1/2023, Pasal 23E ayat (1) UUD NRI 1945, dan Pasal 10 ayat (1) UU No. 15 Tahun 2006, lembaga negara yang berwenang mengaudit dan menetapkan jumlah kerugian negara adalah Badan Pemeriksa Keuangan (BPK).'
+            },
+            {
+                q: '5. Konsepsi kerugian keuangan negara yang dianut dalam hukum tipikor Indonesia pasca-Putusan MK No. 25/PUU-XIV/2016 dan ditegaskan kembali dalam Putusan 28/PUU-XXIV/2026 adalah...',
+                options: [
+                    'Potential loss (perkiraan kerugian) sebagai delik formil.',
+                    'Actual loss (kerugian yang benar-benar sudah terjadi, nyata, dan pasti jumlahnya) sebagai delik materiil.',
+                    'Absolute liability tanpa perlu membuktikan kesalahan pelaku.',
+                    'Symbolic loss yang nilainya ditentukan berdasarkan estimasi jaksa penuntut umum.'
+                ],
+                correct: 1,
+                explanation: 'Rujukan Paragraf [3.11.2]: Konsepsi kerugian negara yang dianut adalah delik materiil (actual loss) sesuai Pasal 1 angka 22 UU Perbendaharaan Negara dan Pasal 1 angka 15 UU BPK, yakni kekurangan uang, surat berharga, dan barang yang nyata dan pasti jumlahnya.'
+            },
+            {
+                q: '6. Bagaimana MK menjawab kekhawatiran Pemohon bahwa Pasal 603 & 604 KUHP menjadikan hukum pidana sebagai primum remedium terhadap kesalahan administratif pejabat?',
+                options: [
+                    'MK membenarkan bahwa pemberantasan korupsi memang harus menggunakan pidana sebagai upaya pertama.',
+                    'MK merujuk UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan bahwa dugaan penyalahgunaan wewenang administratif diselesaikan terlebih dahulu secara administratif sebelum masuk ranah pidana (tetap ultimum remedium).',
+                    'MK menghapus frasa "menyalahgunakan kewenangan" dari Pasal 604 KUHP.',
+                    'MK menyerahkan seluruh sengketa kerugian negara ke Pengadilan Niaga.'
+                ],
+                correct: 1,
+                explanation: 'Rujukan Paragraf [3.11.3]: Merujuk UU 30/2014 (Pasal 20, 21, 70, 80) dan Putusan MK 25/PUU-XIV/2016, kesalahan administratif yang merugikan negara diselesaikan secara administratif terlebih dahulu. Pidana dalam Pasal 603 & 604 tetap merupakan upaya terakhir (ultimum remedium).'
+            },
+            {
+                q: '7. Terkait perlindungan pihak ketiga/vendor yang beriktikad baik, apa penegasan MK mengenai unsur mens rea dalam tindak pidana korupsi?',
+                options: [
+                    'Hasil audit BPK otomatis membuktikan niat jahat (mens rea) vendor.',
+                    'Penilaian ada tidaknya mens rea merupakan kewenangan hakim; tanpa terbukti adanya iktikad tidak baik atau perbuatan melawan hukum (willens en wetens), seseorang/korporasi tidak dapat dipidana.',
+                    'Vendor pihak ketiga kebal hukum dan sama sekali tidak dapat dijerat pasal korupsi.',
+                    'Mens rea hanya berlaku untuk pejabat eselon I dan II.'
+                ],
+                correct: 1,
+                explanation: 'Rujukan Paragraf [3.11.4]: MK menegaskan sifat "merugikan keuangan negara" tidak dapat serta-merta memidana orang/korporasi selama tidak terbukti tindakan tersebut dilakukan dengan iktikad tidak baik (mens rea) atau bertentangan dengan hukum.'
+            },
+            {
+                q: '8. Dalam Paragraf [3.12], meskipun MK menolak permohonan Pemohon, pesan konstitusional apakah yang disampaikan MK kepada pembentuk undang-undang (DPR dan Pemerintah)?',
+                options: [
+                    'Memerintahkan DPR mencabut UU No. 1 Tahun 2023 tentang KUHP dalam waktu 30 hari.',
+                    'Mendorong pembentuk undang-undang dalam Prolegnas 2025–2029 untuk memprioritaskan pengkajian komprehensif dan merumuskan ulang norma tipikor agar lebih berkepastian hukum tanpa melemahkan pemberantasan extraordinary crime.',
+                    'Melarang DPR melakukan revisi terhadap UU Tipikor selama 10 tahun ke depan.',
+                    'Meminta Presiden menerbitkan Perppu untuk mengganti Pasal 603 KUHP.'
+                ],
+                correct: 1,
+                explanation: 'Rujukan Paragraf [3.12]: Mengutip Putusan MK No. 142/PUU-XXII/2024, MK memahami potensi tafsir tidak tunggal dalam praktik dan mendorong pembentuk undang-undang dalam Prolegnas 2025-2029 untuk mengkaji dan merumuskan ulang norma tipikor dengan prinsip meaningful participation.'
+            },
+            {
+                q: '9. Perbandingan hukum asing manakah yang dikutip para Pemohon untuk menunjukkan perlunya pembuktian "knowing violations" atau "special legal duty" sebelum memidana vendor?',
+                options: [
+                    'Magna Carta (Inggris) dan Code Napoleon (Prancis)',
+                    'False Claims Act (Amerika Serikat) dan prinsip Untreue dalam § 266 StGB (Jerman)',
+                    'Sherman Antitrust Act (AS) dan Wetboek van Strafrecht (Belanda)',
+                    'Sarbanes-Oxley Act (AS) dan Bribery Act (Inggris)'
+                ],
+                correct: 1,
+                explanation: 'Rujukan Bagian III.D Duduk Perkara & Paragraf [3.8] angka 4: Pemohon membandingkan dengan False Claims Act (AS) yang membedakan kesalahan administratif dari knowing violations, serta konsep Untreue (§ 266 StGB Jerman) yang mensyaratkan special legal duty.'
+            },
+            {
+                q: '10. Kapan Putusan Mahkamah Konstitusi Nomor 28/PUU-XXIV/2026 diucapkan dalam Sidang Pleno terbuka untuk umum, dan siapa Ketua Majelis Hakim yang memutusnya?',
+                options: [
+                    '9 Februari 2026, diketuai oleh Prof. Dr. Saldi Isra, S.H.',
+                    '2 Maret 2026, diketuai oleh Dr. Suhartoyo, S.H., M.H.',
+                    '14 Januari 2026, diketuai oleh Prof. Dr. Anwar Usman, S.H.',
+                    '17 Desember 2025, diketuai oleh Prof. Dr. M. Guntur Hamzah.'
+                ],
+                correct: 1,
+                explanation: 'Rujukan Halaman 46–47 Putusan: Diputus dalam RPH pada Senin, 9 Februari 2026, dan diucapkan dalam Sidang Pleno terbuka untuk umum pada Senin, 2 Maret 2026 pukul 10.37 WIB oleh sembilan Hakim Konstitusi dengan Suhartoyo sebagai Ketua merangkap Anggota.'
+            }
+        ];
+
+        // ==========================================
+        // 2. STATE & INITIALIZATION
+        // ==========================================
+        let currentModule = 'dashboard';
+        let visitedModules = new Set(['dashboard']);
+        let activeHighlight = null; // 'unsur' | 'sanksi' | null
+        let activePemohon = 1;
+        let activeIsuId = 'isu1';
+        let quizAnswers = {}; // { questionIndex: selectedOptionIndex }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            renderNavigation();
+            renderStandingAnalysis(1);
+            renderBuktiGrid('all');
+            renderIsuTabs();
+            renderDialektikaSplit('isu1');
+            renderKomparasiSubjekTable();
+            renderFlashcards('');
+            renderQuiz();
+            setupEventListeners();
+        });
+
+        // ==========================================
+        // 3. NAVIGATION & PROGRESS LOGIC
+        // ==========================================
+        function renderNavigation() {
+            const desktopNav = document.getElementById('desktop-nav-links');
+            const mobileNav = document.getElementById('mobile-nav-links');
+            
+            const buildNavHTML = () => modulesMeta.map((m, idx) => {
+                const isActive = m.id === currentModule;
+                const isVisited = visitedModules.has(m.id);
+                return `
+                    <button onclick="navigateTo('${m.id}')" 
+                        class="w-full flex items-center justify-between px-3.5 py-3 rounded-xl text-left text-sm transition-all ${
+                            isActive 
+                            ? 'bg-gradient-to-r from-gold-500/25 to-gold-500/5 text-gold-300 border border-gold-400/50 font-semibold shadow-sm' 
+                            : 'text-slate-300 hover:bg-navy-800 hover:text-white font-medium'
+                        }">
+                        <div class="flex items-center space-x-3">
+                            <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs ${
+                                isActive ? 'bg-gold-500 text-navy-950 font-bold' : 'bg-navy-800 text-gold-400'
+                            }">
+                                <i class="fa-solid ${m.icon}"></i>
+                            </span>
+                            <span>${idx + 1}. ${m.title}</span>
+                        </div>
+                        ${isVisited && !isActive ? '<i class="fa-solid fa-circle-check text-[11px] text-emerald-400/80"></i>' : ''}
+                    </button>
+                `;
+            }).join('');
+
+            desktopNav.innerHTML = buildNavHTML();
+            mobileNav.innerHTML = buildNavHTML();
+            updateProgressUI();
+        }
+
+        function navigateTo(moduleId) {
+            currentModule = moduleId;
+            visitedModules.add(moduleId);
+
+            // Hide all sections, show target
+            document.querySelectorAll('.module-section').forEach(sec => sec.classList.add('hidden'));
+            const targetSec = document.getElementById(`sec-${moduleId}`);
+            if (targetSec) {
+                targetSec.classList.remove('hidden');
+            }
+
+            // Update Breadcrumb & Page Title
+            const meta = modulesMeta.find(m => m.id === moduleId);
+            if (meta) {
+                document.getElementById('breadcrumb-current').textContent = meta.title;
+                document.getElementById('page-title').textContent = meta.fullTitle;
+            }
+
+            // Close mobile drawer if open
+            document.getElementById('mobile-drawer').classList.add('hidden');
+            // Close search panel if open
+            document.getElementById('search-results-panel').classList.add('hidden');
+
+            renderNavigation();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function updateProgressUI() {
+            const count = visitedModules.size;
+            const total = modulesMeta.length;
+            const pct = Math.round((count / total) * 100);
+            document.getElementById('progress-text').textContent = `${count}/${total} Modul`;
+            document.getElementById('progress-bar').style.width = `${pct}%`;
+        }
+
+        // ==========================================
+        // 4. MODUL 2: PASAL HIGHLIGHTER LOGIC
+        // ==========================================
+        function togglePasalHighlight(type) {
+            const unsurEls = document.querySelectorAll('.hl-unsur');
+            const sanksiEls = document.querySelectorAll('.hl-sanksi');
+            const btnUnsur = document.getElementById('btn-highlight-unsur');
+            const btnSanksi = document.getElementById('btn-highlight-sanksi');
+
+            // Reset styles first
+            unsurEls.forEach(el => el.classList.remove('bg-gold-200', 'text-navy-950', 'ring-1', 'ring-gold-500'));
+            sanksiEls.forEach(el => el.classList.remove('bg-sky-200', 'text-navy-950', 'ring-1', 'ring-sky-500'));
+            btnUnsur.classList.remove('ring-2', 'ring-gold-500');
+            btnSanksi.classList.remove('ring-2', 'ring-sky-500');
+
+            if (activeHighlight === type) {
+                activeHighlight = null;
+                return;
+            }
+
+            activeHighlight = type;
+            if (type === 'unsur') {
+                unsurEls.forEach(el => el.classList.add('bg-gold-200', 'text-navy-950', 'ring-1', 'ring-gold-500'));
+                btnUnsur.classList.add('ring-2', 'ring-gold-500');
+            } else if (type === 'sanksi') {
+                sanksiEls.forEach(el => el.classList.add('bg-sky-200', 'text-navy-950', 'ring-1', 'ring-sky-500'));
+                btnSanksi.classList.add('ring-2', 'ring-sky-500');
+            }
+        }
+
+        // ==========================================
+        // 5. MODUL 3: LEGAL STANDING & BUKTI LOGIC
+        // ==========================================
+        function selectPemohonStanding(num) {
+            activePemohon = num;
+            const btn1 = document.getElementById('tab-pemohon-1');
+            const btn2 = document.getElementById('tab-pemohon-2');
+
+            if (num === 1) {
+                btn1.className = 'px-4 py-2 rounded-lg text-xs font-bold bg-navy-900 text-gold-400 shadow transition';
+                btn2.className = 'px-4 py-2 rounded-lg text-xs font-bold text-navy-900 hover:bg-white/60 transition';
+            } else {
+                btn2.className = 'px-4 py-2 rounded-lg text-xs font-bold bg-navy-900 text-gold-400 shadow transition';
+                btn1.className = 'px-4 py-2 rounded-lg text-xs font-bold text-navy-900 hover:bg-white/60 transition';
+            }
+            renderStandingAnalysis(num);
+        }
+
+        function renderStandingAnalysis(num) {
+            const data = standingData[num];
+            const container = document.getElementById('standing-analysis-container');
+            
+            container.innerHTML = `
+                <div class="border-b border-slate-200 pb-5 mb-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+                    <div>
+                        <span class="px-2.5 py-1 rounded bg-gold-100 text-gold-800 text-xs font-bold">${data.badge}</span>
+                        <h4 class="font-serif text-2xl font-bold text-navy-900 mt-1.5">${data.nama}</h4>
+                        <p class="text-sm text-slate-600 mt-1">${data.profil}</p>
+                    </div>
+                    <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-4 md:max-w-sm shrink-0">
+                        <div class="flex items-center text-emerald-800 font-bold text-xs uppercase tracking-wider mb-1">
+                            <i class="fa-solid fa-circle-check mr-1.5 text-emerald-600"></i> Penilaian MK (Paragraf [3.6])
+                        </div>
+                        <p class="text-xs text-emerald-900 leading-relaxed">${data.kesimpulanMK}</p>
+                    </div>
+                </div>
+
+                <div class="space-y-3">
+                    ${data.syarat.map((s, idx) => `
+                        <div class="p-4 rounded-xl bg-cream-50 border border-cream-200 hover:border-gold-400 transition flex items-start space-x-4">
+                            <div class="w-9 h-9 rounded-lg bg-navy-900 text-gold-400 font-serif font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">
+                                ${idx + 1}
+                            </div>
+                            <div>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-[11px] font-bold uppercase tracking-wider text-gold-700">${s.no}</span>
+                                    <span class="text-emerald-600 text-xs font-semibold"><i class="fa-solid fa-check"></i> Terpenuhi</span>
+                                </div>
+                                <h5 class="font-bold text-navy-900 text-sm sm:text-base mt-0.5">${s.judul}</h5>
+                                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed mt-1">${s.uraian}</p>
+                            </div>
+                        </div>
+                    `).join('')}
+                </div>
+            `;
+        }
+
+        function filterBukti(category) {
+            document.querySelectorAll('.bukti-filter-btn').forEach(btn => {
+                if (btn.dataset.filter === category) {
+                    btn.className = 'bukti-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-navy-900 text-white';
+                } else {
+                    btn.className = 'bukti-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200';
+                }
+            });
+            renderBuktiGrid(category);
+        }
+
+        function renderBuktiGrid(category) {
+            const filtered = category === 'all' ? buktiList : buktiList.filter(b => b.kategori === category);
+            const grid = document.getElementById('bukti-grid');
+            grid.innerHTML = filtered.map(b => `
+                <div class="p-4 rounded-xl border border-slate-200 bg-cream-50/50 hover:bg-white hover:border-gold-400 transition shadow-sm">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="px-2.5 py-0.5 rounded bg-navy-900 text-gold-400 font-mono text-xs font-bold">${b.kode}</span>
+                        <span class="text-[11px] font-medium text-slate-400 uppercase">${b.kategori === 'p1' ? 'Pemohon I' : b.kategori === 'p2' ? 'Pemohon II' : 'Norma Dasar'}</span>
+                    </div>
+                    <h5 class="font-bold text-navy-900 text-sm">${b.judul}</h5>
+                    <p class="text-xs text-slate-600 mt-1 leading-relaxed">${b.ket}</p>
+                </div>
+            `).join('');
+        }
+
+        // ==========================================
+        // 6. MODUL 4: DIALEKTIKA ARGUMEN & TABEL
+        // ==========================================
+        function renderIsuTabs() {
+            const container = document.getElementById('isu-tabs-container');
+            container.innerHTML = isuDialektika.map(isu => {
+                const isActive = isu.id === activeIsuId;
+                return `
+                    <button onclick="selectIsu('${isu.id}')" 
+                        class="p-3.5 rounded-xl text-left border transition ${
+                            isActive 
+                            ? 'bg-navy-900 text-white border-gold-400 shadow-md' 
+                            : 'bg-cream-50 text-navy-900 border-slate-200 hover:border-gold-400'
+                        }">
+                        <span class="text-[11px] font-bold uppercase tracking-wider block ${isActive ? 'text-gold-400' : 'text-gold-700'}">${isu.paragraf}</span>
+                        <span class="text-xs sm:text-sm font-bold mt-0.5 block">${isu.shortTitle}</span>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function selectIsu(id) {
+            activeIsuId = id;
+            renderIsuTabs();
+            renderDialektikaSplit(id);
+        }
+
+        function renderDialektikaSplit(id) {
+            const isu = isuDialektika.find(i => i.id === id);
+            const container = document.getElementById('dialektika-split-view');
+
+            container.innerHTML = `
+                <!-- Kolom Kiri: Dalil Para Pemohon -->
+                <div class="bg-white rounded-2xl border-2 border-amber-200 overflow-hidden shadow-sm flex flex-col">
+                    <div class="bg-amber-50 border-b border-amber-200 px-6 py-4 flex items-center justify-between">
+                        <div class="flex items-center space-x-2.5">
+                            <div class="w-8 h-8 rounded-lg bg-amber-600 text-white flex items-center justify-center text-sm">
+                                <i class="fa-solid fa-file-signature"></i>
+                            </div>
+                            <div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-amber-800">Posita Permohonan</span>
+                                <h4 class="font-serif font-bold text-navy-900 text-base">Dalil Para Pemohon</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 space-y-4">
+                        <h5 class="font-serif font-bold text-navy-900 text-base border-b border-slate-100 pb-2">${isu.fullTitle}</h5>
+                        <ul class="space-y-3">
+                            ${isu.pemohon.map(p => `
+                                <li class="flex items-start space-x-3 text-sm text-slate-700 leading-relaxed">
+                                    <i class="fa-solid fa-circle-exclamation text-amber-600 mt-1 shrink-0"></i>
+                                    <span>${p}</span>
+                                </li>
+                            `).join('')}
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Kolom Kanan: Pertimbangan Hukum MK (Ratio Decidendi) -->
+                <div class="bg-white rounded-2xl border-2 border-navy-800 overflow-hidden shadow-sm flex flex-col">
+                    <div class="bg-navy-900 text-white px-6 py-4 flex items-center justify-between">
+                        <div class="flex items-center space-x-2.5">
+                            <div class="w-8 h-8 rounded-lg bg-gold-500 text-navy-950 flex items-center justify-center text-sm">
+                                <i class="fa-solid fa-gavel"></i>
+                            </div>
+                            <div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-gold-400">Ratio Decidendi (${isu.paragraf})</span>
+                                <h4 class="font-serif font-bold text-white text-base">Pertimbangan Hukum MK</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 space-y-4 bg-cream-50/40">
+                        <h5 class="font-serif font-bold text-navy-900 text-base border-b border-slate-200 pb-2">Jawaban Konstitusional Mahkamah</h5>
+                        <ul class="space-y-3">
+                            ${isu.mk.map(m => `
+                                <li class="flex items-start space-x-3 text-sm text-slate-800 leading-relaxed">
+                                    <i class="fa-solid fa-scale-balanced text-gold-600 mt-1 shrink-0"></i>
+                                    <span>${m}</span>
+                                </li>
+                            `).join('')}
+                        </ul>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderKomparasiSubjekTable() {
+            const tbody = document.getElementById('komparasi-subjek-tbody');
+            tbody.innerHTML = komparasiSubjekData.map((row, i) => `
+                <tr class="${i % 2 === 0 ? 'bg-white' : 'bg-cream-50/60'} hover:bg-gold-50/50 transition">
+                    <td class="py-3 px-4 font-semibold text-navy-900 text-xs sm:text-sm">${row.aspek}</td>
+                    <td class="py-3 px-4 text-slate-700 text-xs sm:text-sm border-l border-slate-200">${row.pejabat}</td>
+                    <td class="py-3 px-4 text-slate-700 text-xs sm:text-sm border-l border-slate-200">${row.vendor}</td>
+                </tr>
+            `).join('');
+        }
+
+        // ==========================================
+        // 7. MODUL 5: FLASHCARDS GLOSARIUM
+        // ==========================================
+        function renderFlashcards(filterText) {
+            const grid = document.getElementById('flashcards-grid');
+            const query = filterText.toLowerCase().trim();
+            const filtered = glossaryTerms.filter(g => 
+                g.term.toLowerCase().includes(query) || 
+                g.def.toLowerCase().includes(query) ||
+                g.category.toLowerCase().includes(query)
+            );
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `<div class="col-span-full text-center py-10 text-slate-500 text-sm">Tidak ditemukan istilah yang cocok dengan kata kunci "<strong>${filterText}</strong>".</div>`;
+                return;
+            }
+
+            grid.innerHTML = filtered.map((item, idx) => `
+                <div onclick="this.classList.toggle('flipped')" class="perspective-1000 h-56 cursor-pointer group">
+                    <div class="flip-card-inner relative w-full h-full transform-style-3d">
+                        <!-- Front Face -->
+                        <div class="backface-hidden absolute inset-0 bg-white rounded-2xl border-2 border-slate-200 group-hover:border-gold-400 p-6 shadow-sm flex flex-col justify-between">
+                            <div class="flex items-center justify-between">
+                                <span class="px-2.5 py-0.5 rounded-full bg-gold-100 text-gold-800 text-[11px] font-bold">${item.category}</span>
+                                <span class="text-xs text-slate-400 group-hover:text-gold-600 transition"><i class="fa-solid fa-rotate"></i> Balik</span>
+                            </div>
+                            <div class="text-center my-auto">
+                                <h4 class="font-serif text-xl font-bold text-navy-900 italic">${item.term}</h4>
+                            </div>
+                            <p class="text-[11px] text-center text-slate-400">Klik kartu untuk melihat definisi</p>
+                        </div>
+
+                        <!-- Back Face -->
+                        <div class="backface-hidden rotate-y-180 absolute inset-0 bg-navy-900 text-white rounded-2xl border-2 border-gold-500 p-6 shadow-md flex flex-col justify-between">
+                            <div class="flex items-center justify-between border-b border-navy-700 pb-2">
+                                <span class="font-serif font-bold text-gold-400 text-sm italic">${item.term}</span>
+                                <i class="fa-solid fa-rotate-left text-xs text-slate-400"></i>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed my-auto">${item.def}</p>
+                            <span class="text-[10px] text-gold-300/80 uppercase tracking-wider">Putusan MK 28/PUU-XXIV/2026</span>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // ==========================================
+        // 8. MODUL 6: INTERACTIVE QUIZ LOGIC
+        // ==========================================
+        function renderQuiz() {
+            const container = document.getElementById('quiz-container');
+            container.innerHTML = quizQuestions.map((item, qIdx) => {
+                const userAnswer = quizAnswers[qIdx];
+                const isAnswered = userAnswer !== undefined;
+
+                return `
+                    <div class="p-5 sm:p-6 rounded-2xl border ${isAnswered ? (userAnswer === item.correct ? 'border-emerald-300 bg-emerald-50/30' : 'border-red-300 bg-red-50/30') : 'border-slate-200 bg-cream-50/40'} transition">
+                        <p class="font-serif font-bold text-navy-900 text-base mb-4 leading-snug">${item.q}</p>
+                        <div class="space-y-2.5">
+                            ${item.options.map((opt, oIdx) => {
+                                let btnStyle = 'bg-white border-slate-200 text-slate-700 hover:border-navy-600 hover:bg-navy-50/40';
+                                let iconHTML = `<span class="w-6 h-6 rounded-full border border-slate-300 text-xs font-bold flex items-center justify-center shrink-0">${String.fromCharCode(65 + oIdx)}</span>`;
+
+                                if (isAnswered) {
+                                    if (oIdx === item.correct) {
+                                        btnStyle = 'bg-emerald-100 border-emerald-500 text-emerald-950 font-semibold';
+                                        iconHTML = `<span class="w-6 h-6 rounded-full bg-emerald-600 text-white text-xs flex items-center justify-center shrink-0"><i class="fa-solid fa-check"></i></span>`;
+                                    } else if (oIdx === userAnswer) {
+                                        btnStyle = 'bg-red-100 border-red-500 text-red-950';
+                                        iconHTML = `<span class="w-6 h-6 rounded-full bg-red-600 text-white text-xs flex items-center justify-center shrink-0"><i class="fa-solid fa-xmark"></i></span>`;
+                                    } else {
+                                        btnStyle = 'bg-white/60 border-slate-200 text-slate-400 opacity-75';
+                                    }
+                                }
+
+                                return `
+                                    <button onclick="answerQuiz(${qIdx}, ${oIdx})" ${isAnswered ? 'disabled' : ''} 
+                                        class="w-full text-left p-3.5 rounded-xl border text-xs sm:text-sm flex items-start space-x-3 transition ${btnStyle}">
+                                        ${iconHTML}
+                                        <span class="pt-0.5 leading-relaxed">${opt}</span>
+                                    </button>
+                                `;
+                            }).join('')}
+                        </div>
+
+                        ${isAnswered ? `
+                            <div class="mt-4 p-4 rounded-xl bg-navy-900 text-white text-xs leading-relaxed border-l-4 border-gold-400">
+                                <span class="font-bold text-gold-400 uppercase tracking-wider block mb-1">
+                                    ${userAnswer === item.correct ? '✓ Jawaban Tepat!' : '✕ Kurang Tepat'} — Pembahasan Hukum:
+                                </span>
+                                ${item.explanation}
+                            </div>
+                        ` : ''}
+                    </div>
+                `;
+            }).join('');
+
+            updateQuizScore();
+        }
+
+        function answerQuiz(qIdx, oIdx) {
+            if (quizAnswers[qIdx] !== undefined) return;
+            quizAnswers[qIdx] = oIdx;
+            renderQuiz();
+        }
+
+        function updateQuizScore() {
+            let score = 0;
+            Object.keys(quizAnswers).forEach(qIdx => {
+                if (quizAnswers[qIdx] === quizQuestions[qIdx].correct) score++;
+            });
+
+            document.getElementById('quiz-score-badge').textContent = `${score} / ${quizQuestions.length}`;
+
+            const answeredCount = Object.keys(quizAnswers).length;
+            const summaryBox = document.getElementById('quiz-result-summary');
+            if (answeredCount === quizQuestions.length) {
+                summaryBox.classList.remove('hidden');
+                const titleEl = document.getElementById('quiz-final-title');
+                const descEl = document.getElementById('quiz-final-desc');
+                if (score >= 8) {
+                    titleEl.textContent = `Sangat Memuaskan! Skor: ${score * 10}%`;
+                    descEl.textContent = 'Anda menguasai konstruksi hukum acara MK, konsep actual loss, mens rea, dan ratio decidendi Putusan No. 28/PUU-XXIV/2026 dengan sangat baik.';
+                } else if (score >= 5) {
+                    titleEl.textContent = `Cukup Baik! Skor: ${score * 10}%`;
+                    descEl.textContent = 'Pemahaman dasar Anda sudah baik. Anda dapat meninjau kembali modul Bedah Pasal dan Dialektika Argumen untuk memperdalam analisis.';
+                } else {
+                    titleEl.textContent = `Perlu Pendalaman! Skor: ${score * 10}%`;
+                    descEl.textContent = 'Silakan pelajari kembali flashcards glosarium dan pertimbangan hukum MK pada tiap isu, lalu ulangi kuis ini.';
+                }
+            } else {
+                summaryBox.classList.add('hidden');
+            }
+        }
+
+        function resetQuiz() {
+            quizAnswers = {};
+            renderQuiz();
+            document.getElementById('sec-kuis').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // ==========================================
+        // 9. EVENT LISTENERS (MOBILE MENU & SEARCH)
+        // ==========================================
+        function setupEventListeners() {
+            // Mobile Menu
+            document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+                document.getElementById('mobile-drawer').classList.remove('hidden');
+            });
+            document.getElementById('close-mobile-menu').addEventListener('click', () => {
+                document.getElementById('mobile-drawer').classList.add('hidden');
+            });
+            document.getElementById('mobile-backdrop').addEventListener('click', () => {
+                document.getElementById('mobile-drawer').classList.add('hidden');
+            });
+
+            // Glossary Filter
+            document.getElementById('glossary-filter-input').addEventListener('input', (e) => {
+                renderFlashcards(e.target.value);
+            });
+
+            // Global Search
+            const searchInput = document.getElementById('global-search-input');
+            const resultsPanel = document.getElementById('search-results-panel');
+            const resultsList = document.getElementById('search-results-list');
+            const queryLabel = document.getElementById('search-query-label');
+
+            searchInput.addEventListener('input', (e) => {
+                const q = e.target.value.trim().toLowerCase();
+                if (q.length < 2) {
+                    resultsPanel.classList.add('hidden');
+                    return;
+                }
+
+                queryLabel.textContent = e.target.value;
+                const matches = [];
+
+                // Search in Glossary
+                glossaryTerms.forEach(g => {
+                    if (g.term.toLowerCase().includes(q) || g.def.toLowerCase().includes(q)) {
+                        matches.push({ module: 'glosarium', badge: 'Glosarium', title: g.term, snippet: g.def });
+                    }
+                });
+
+                // Search in Bukti
+                buktiList.forEach(b => {
+                    if (b.kode.toLowerCase().includes(q) || b.judul.toLowerCase().includes(q) || b.ket.toLowerCase().includes(q)) {
+                        matches.push({ module: 'legal-standing', badge: 'Alat Bukti', title: `${b.kode}: ${b.judul}`, snippet: b.ket });
+                    }
+                });
+
+                // Search in Dialektika
+                isuDialektika.forEach(isu => {
+                    const combined = `${isu.fullTitle} ${isu.pemohon.join(' ')} ${isu.mk.join(' ')}`.toLowerCase();
+                    if (combined.includes(q)) {
+                        matches.push({ module: 'dialektika', badge: 'Pertimbangan MK', title: isu.fullTitle, snippet: isu.mk[0] });
+                    }
+                });
+
+                if (matches.length === 0) {
+                    resultsList.innerHTML = `<p class="text-xs text-slate-500 py-2">Tidak ditemukan hasil yang relevan.</p>`;
+                } else {
+                    resultsList.innerHTML = matches.slice(0, 8).map(m => `
+                        <div onclick="navigateTo('${m.module}')" class="p-3 rounded-xl bg-cream-50 hover:bg-gold-50 border border-slate-200 cursor-pointer transition">
+                            <div class="flex items-center justify-between mb-1">
+                                <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-navy-900 text-gold-400">${m.badge}</span>
+                                <span class="text-[11px] text-navy-700 font-semibold">Buka Modul →</span>
+                            </div>
+                            <p class="font-bold text-navy-900 text-xs sm:text-sm">${m.title}</p>
+                            <p class="text-xs text-slate-600 line-clamp-2 mt-0.5">${m.snippet}</p>
+                        </div>
+                    `).join('');
+                }
+
+                resultsPanel.classList.remove('hidden');
+            });
+
+            document.getElementById('close-search-btn').addEventListener('click', () => {
+                resultsPanel.classList.add('hidden');
+                searchInput.value = '';
+            });
+        }
+    </script>
+</body>
+</html>
